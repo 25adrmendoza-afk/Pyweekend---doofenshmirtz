@@ -1,0 +1,30 @@
+[gd_resource type="Theme" format=3 uid="uid://76ds32qo0c4g"]
+
+[ext_resource type="FontFile" uid="uid://dfsgb6bgs5ma2" path="res://espacio_arte_ui/ui/AveriaLibre-Bold.ttf" id="1_ghiga"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_akxv4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q1rc1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2e4a3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jd62c"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vt0dq"]
+
+[resource]
+default_font = ExtResource("1_ghiga")
+default_font_size = 30
+Button/colors/font_color = Color(0.9529412, 0.8901961, 0.7647059, 1)
+Button/colors/font_disabled_color = Color(0.627451, 0.54509807, 0.41568628, 1)
+Button/colors/font_focus_color = Color(1, 0.8784314, 0.5411765, 1)
+Button/colors/font_hover_color = Color(1, 0.8784314, 0.5411765, 1)
+Button/colors/font_hover_pressed_color = Color(1, 0.8117647, 0.36078432, 1)
+Button/colors/font_outline_color = Color(0.2901961, 0.14117648, 0.0627451, 1)
+Button/colors/font_pressed_color = Color(1, 0.8117647, 0.36078432, 1)
+Button/constants/outline_size = 4
+Button/styles/disabled = SubResource("StyleBoxEmpty_akxv4")
+Button/styles/focus = SubResource("StyleBoxEmpty_q1rc1")
+Button/styles/hover = SubResource("StyleBoxEmpty_2e4a3")
+Button/styles/normal = SubResource("StyleBoxEmpty_jd62c")
+Button/styles/pressed = SubResource("StyleBoxEmpty_vt0dq")

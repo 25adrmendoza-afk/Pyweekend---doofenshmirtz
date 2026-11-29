@@ -11,11 +11,18 @@ config_version=5
 [application]
 
 config/name="Doofenshmirtz RPG"
+run/main_scene="uid://bhruim577v8y1"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GameState="*uid://bff3cc8kx3wlf"
+
 [display]
 
+window/size/viewport_width=1344
+window/size/viewport_height=756
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
