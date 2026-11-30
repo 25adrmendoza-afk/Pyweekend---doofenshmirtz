@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bs1xoiihir05j"]
+
+[ext_resource type="Script" uid="uid://b637bovii0bs1" path="res://espacio_capitan/dialogos/cuadro_dialogo.gd" id="1_e5dwn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cnk4i"]
+bg_color = Color(0.23921569, 0.14901961, 0.08627451, 1)
+
+[node name="CuadroDialogo" type="CanvasLayer" unique_id=1481477294]
+layer = 10
+script = ExtResource("1_e5dwn")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=734027107]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 170)
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_cnk4i")
+
+[node name="Margen" type="MarginContainer" parent="Panel" unique_id=400314908]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Caja" type="VBoxContainer" parent="Panel/Margen" unique_id=1675881592]
+layout_mode = 2
+
+[node name="Nombre" type="Label" parent="Panel/Margen/Caja" unique_id=213239002]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.4, 0, 0.53333336)
+theme_override_font_sizes/font_size = 22
+
+[node name="Texto" type="RichTextLabel" parent="Panel/Margen/Caja" unique_id=1946611706]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+bbcode_enabled = true
+
+[node name="Opciones" type="HBoxContainer" parent="Panel/Margen/Caja" unique_id=1650974107]
+unique_name_in_owner = true
+layout_mode = 2

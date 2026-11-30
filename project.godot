@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 GameState="*uid://bff3cc8kx3wlf"
+Dialogo="*uid://bs1xoiihir05j"
 
 [display]
 
