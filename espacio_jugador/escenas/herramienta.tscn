@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dm8qfajpfsc0d"]
+
+[ext_resource type="Script" uid="uid://cum2nojcvlw8l" path="res://espacio_jugador/escenas/herramienta.gd" id="1_2lp8n"]
+[ext_resource type="Texture2D" uid="uid://ggys06qcgvl4" path="res://icon.svg" id="2_3joit"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xrivr"]
+radius = 12.0
+
+[node name="Herramienta" type="Area2D" unique_id=1867994633]
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_2lp8n")
+textura_herramienta = ExtResource("2_3joit")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1674522904]
+scale = Vector2(0.18, 0.18)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=316040236]
+shape = SubResource("CircleShape2D_xrivr")
+
+[node name="Indicador" type="Label" parent="." unique_id=184124076]
+visible = false
+offset_left = -60.0
+offset_top = -40.0
+offset_right = 60.0
+offset_bottom = -14.0
+theme_override_font_sizes/font_size = 16
+text = "[E] Recoger"
+horizontal_alignment = 1
+vertical_alignment = 1

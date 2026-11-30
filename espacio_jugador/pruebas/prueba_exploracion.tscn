@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cwdo33lubuop1"]
+
+[ext_resource type="PackedScene" uid="uid://di3x34mgmmn5g" path="res://espacio_jugador/escenas/cantuna.tscn" id="1_oid3f"]
+[ext_resource type="PackedScene" uid="uid://dm8qfajpfsc0d" path="res://espacio_jugador/escenas/herramienta.tscn" id="2_ulq5d"]
+
+[node name="PruebaExploracion" type="Node2D" unique_id=1458912812]
+
+[node name="Cantuna" parent="." unique_id=1258401112 instance=ExtResource("1_oid3f")]
+position = Vector2(300, 250)
+rotation = -0.0076071704
+
+[node name="Herramienta" parent="." unique_id=1867994633 instance=ExtResource("2_ulq5d")]
+position = Vector2(58, 284)
+
+[node name="Herramienta2" parent="." unique_id=1575533222 instance=ExtResource("2_ulq5d")]
+position = Vector2(58, 284)
+nombre_herramienta = "Pico"
+id_herramienta = "pico"
+
+[node name="Herramienta3" parent="." unique_id=751673296 instance=ExtResource("2_ulq5d")]
+position = Vector2(58, 284)
+nombre_herramienta = "Pala"
+id_herramienta = "pala"
+
+[node name="Herramienta4" parent="." unique_id=614636000 instance=ExtResource("2_ulq5d")]
+position = Vector2(58, 284)
+nombre_herramienta = "Cincel"
+id_herramienta = "cincel"
