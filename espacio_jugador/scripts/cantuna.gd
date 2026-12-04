@@ -11,6 +11,7 @@ var ultima_direccion: String = "down"
 var escala_original: Vector2
 var posicion_original: Vector2
 var tiempo_respiracion: float = 0.0
+var control_activo: bool = true
 
 @onready var area_interaccion: Area2D = $AreaInteraccion
 
@@ -29,7 +30,14 @@ func _ready():
 
 func _physics_process(delta):
 
+	if not control_activo:
+		velocity = Vector2.ZERO
+		move_and_slide()
+		reposo(delta)
+		return
+
 	var direccion = Vector2.ZERO
+
 
 	# Controles WASD y flechas
 
