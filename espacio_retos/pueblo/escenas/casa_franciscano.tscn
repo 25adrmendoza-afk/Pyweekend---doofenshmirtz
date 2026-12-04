@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://dfsdqtx2x8qyo"]
+
+[ext_resource type="Texture2D" uid="uid://cuati2o3jqaxj" path="res://espacio_arte_ui/objetos/casa_padre.png" id="1_ovbc2"]
+[ext_resource type="Script" uid="uid://bdu8wk0euqu1g" path="res://espacio_retos/pueblo/scripts/casa_franciscano.gd" id="1_sjdlp"]
+[ext_resource type="Texture2D" uid="uid://c62nl64avtse2" path="res://espacio_arte_ui/objetos/puerta.png" id="2_sjdlp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sjdlp"]
+atlas = ExtResource("2_sjdlp")
+region = Rect2(0, 0, 266, 424)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_857oe"]
+atlas = ExtResource("2_sjdlp")
+region = Rect2(266, 0, 266, 424)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1407"]
+atlas = ExtResource("2_sjdlp")
+region = Rect2(532, 0, 266, 424)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j1ehv"]
+atlas = ExtResource("2_sjdlp")
+region = Rect2(798, 0, 266, 424)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p0d7u"]
+atlas = ExtResource("2_sjdlp")
+region = Rect2(1064, 0, 266, 424)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dlj3p"]
+atlas = ExtResource("2_sjdlp")
+region = Rect2(1330, 0, 266, 424)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cnk4i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sjdlp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_857oe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c1407")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j1ehv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p0d7u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dlj3p")
+}],
+"loop": 0,
+"name": &"abrir",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cnk4i"]
+size = Vector2(109, 403)
+
+[node name="CasaFranciscano" type="StaticBody2D" unique_id=1960838505]
+script = ExtResource("1_sjdlp")
+
+[node name="Casa" type="Sprite2D" parent="." unique_id=778638911]
+texture = ExtResource("1_ovbc2")
+
+[node name="Puerta" type="AnimatedSprite2D" parent="." unique_id=1930679343]
+position = Vector2(24, 36.25)
+scale = Vector2(0.5, 0.4274892)
+sprite_frames = SubResource("SpriteFrames_cnk4i")
+animation = &"abrir"
+frame = 5
+frame_progress = 1.0
+
+[node name="ZonaPuerta" type="Area2D" parent="." unique_id=1174294356]
+
+[node name="ColisionPuerta" type="CollisionShape2D" parent="ZonaPuerta" unique_id=1908692401]
+position = Vector2(23.5, 150.5)
+shape = SubResource("RectangleShape2D_cnk4i")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1462147191]
+
+[node name="ColisionCasa" type="CollisionPolygon2D" parent="." unique_id=967664107]
+polygon = PackedVector2Array(-85, 466, -76, 355, -117, 293, -581, 283, -585, -47, -504, -47, -500, 44, -536, 78, -536, 182, -474, 197, -466, 253, -144, 253, -151, 159, -57, 157, -46, 249, 104, 249, 108, 146, 108, 146, 396, 151, 469, 136, 479, 44, 430, 12, 422, -28, 520, 23, 528, 148, 562, -17, 598, -41, 594, 278, 200, 283, 137, 344, 137, 470, 637, 463, 645, -67, 633, -117, 560, -181, 452, -217, 445, -352, 283, -357, 279, -429, 220, -423, 213, -365, -493, -355, -508, -123, -602, -127, -627, -40, -627, 435)
