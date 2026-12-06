@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://jmuvqpjd4sin"]
 
 [ext_resource type="Script" uid="uid://cvdvrfayo0n38" path="res://espacio_retos/pueblo/scripts/rieles_cueva.gd" id="1_plikl"]
-[ext_resource type="Texture2D" uid="uid://cex117b5ow4fx" path="res://espacio_arte_ui/objetos/Vagónmovimiento.png" id="2_tvgfv"]
+[ext_resource type="Texture2D" uid="uid://cex117b5ow4fx" path="res://espacio_arte_ui/objetos/nivel_base/Vagónmovimiento.png" id="2_tvgfv"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_plikl"]
 atlas = ExtResource("2_tvgfv")
@@ -68,7 +68,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cnk4i"]
-size = Vector2(82, 44)
+size = Vector2(212.5, 95)
 
 [node name="RielesCueva" type="Node2D" unique_id=1795095353]
 script = ExtResource("1_plikl")
@@ -80,5 +80,4 @@ animation = &"entrar_cueva"
 [node name="ZonaActivarCarrito" type="Area2D" parent="." unique_id=1532609767]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaActivarCarrito" unique_id=531709675]
-position = Vector2(31, 12)
 shape = SubResource("RectangleShape2D_cnk4i")

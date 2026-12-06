@@ -35,6 +35,12 @@ interactuar={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="jugador"
+2d_physics/layer_2="piedra_pequeña"
+2d_physics/layer_3="piedra_grande"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

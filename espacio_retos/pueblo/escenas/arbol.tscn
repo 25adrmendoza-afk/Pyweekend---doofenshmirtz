@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://olgvewqju26v"]
 
 [ext_resource type="Script" uid="uid://bf6em0fjhjexo" path="res://espacio_retos/pueblo/scripts/arbol.gd" id="1_oco13"]
-[ext_resource type="Texture2D" uid="uid://dcj6tbuu2f6m0" path="res://espacio_arte_ui/objetos/arbol_movimiento.png" id="2_oco13"]
+[ext_resource type="Texture2D" uid="uid://dcj6tbuu2f6m0" path="res://espacio_arte_ui/objetos/nivel_base/arbol_movimiento.png" id="2_oco13"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lf453"]
 atlas = ExtResource("2_oco13")
@@ -53,19 +53,20 @@ animations = [{
 "speed": 2.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_cnk4i"]
-radius = 14.035668
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ky6sj"]
+size = Vector2(25, 9)
 
 [node name="Arbol" type="StaticBody2D" unique_id=1642478316]
+y_sort_enabled = true
 script = ExtResource("1_oco13")
 
 [node name="AnimacionArbol" type="AnimatedSprite2D" parent="." unique_id=1973877322]
-position = Vector2(-65.5, -104.390625)
+position = Vector2(0, -90)
 scale = Vector2(0.41517857, 0.41517857)
 sprite_frames = SubResource("SpriteFrames_q1rc1")
 animation = &"arbol"
 frame_progress = 0.27985975
 
 [node name="ColisionArbol" type="CollisionShape2D" parent="." unique_id=2111115247]
-position = Vector2(-66, -43)
-shape = SubResource("CircleShape2D_cnk4i")
+position = Vector2(0, -23)
+shape = SubResource("RectangleShape2D_ky6sj")

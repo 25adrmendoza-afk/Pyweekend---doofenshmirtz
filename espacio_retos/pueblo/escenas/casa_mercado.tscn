@@ -1,22 +1,28 @@
 [gd_scene format=3 uid="uid://dtlu35xsm1dgl"]
 
-[ext_resource type="Texture2D" uid="uid://bom2lg5cix1ua" path="res://espacio_arte_ui/objetos/casa_mercado.png" id="1_jptyf"]
+[ext_resource type="Texture2D" uid="uid://bom2lg5cix1ua" path="res://espacio_arte_ui/objetos/nivel_base/casa_mercado.png" id="1_jptyf"]
 
-[sub_resource type="Gradient" id="Gradient_x3d1t"]
+[sub_resource type="Gradient" id="Gradient_jptyf"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_akxv4"]
-gradient = SubResource("Gradient_x3d1t")
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_j1ehv"]
+gradient = SubResource("Gradient_jptyf")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
 
 [node name="CasaMercado" type="StaticBody2D" unique_id=1933064016]
 
 [node name="Casa" type="Sprite2D" parent="." unique_id=1818400205]
 texture = ExtResource("1_jptyf")
 
-[node name="Lus" type="PointLight2D" parent="." unique_id=463662472]
+[node name="Luz" type="PointLight2D" parent="." unique_id=463662472]
 position = Vector2(-360, 34.75)
 scale = Vector2(0.6875, 0.85156244)
 color = Color(0.8432658, 0.53506166, 1.0973811e-05, 1)
-texture = SubResource("GradientTexture2D_akxv4")
+texture = SubResource("GradientTexture2D_j1ehv")
 
 [node name="Colision" type="CollisionPolygon2D" parent="." unique_id=1045108538]
 polygon = PackedVector2Array(-315, 527, 36, 574, 352, 571, 496, 555, 673, 401, 703, 309, 757, 307, 778, 248, 765, 197, 718, 179, 700, 147, 697, -160, 433, -242, 427, -461, -471, -472, -477, -162, -677, -98, -691, 184, -664, 221, -703, 221, -741, 223, -763, 279, -752, 327, -717, 343, -669, 338, -672, 405, -619, 502, -516, 504, -491, 527, -315, 527)

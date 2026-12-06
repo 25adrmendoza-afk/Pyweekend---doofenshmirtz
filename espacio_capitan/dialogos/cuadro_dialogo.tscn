@@ -1,13 +1,141 @@
 [gd_scene format=3 uid="uid://bs1xoiihir05j"]
 
 [ext_resource type="Script" uid="uid://b637bovii0bs1" path="res://espacio_capitan/dialogos/cuadro_dialogo.gd" id="1_e5dwn"]
+[ext_resource type="Texture2D" uid="uid://bebv2oca5cdd8" path="res://espacio_arte_ui/objetos/dialogo_cantuna_padre.png" id="2_cxaqm"]
+[ext_resource type="Texture2D" uid="uid://bibauflxr4j8g" path="res://espacio_arte_ui/objetos/padre.png" id="3_h8iax"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cnk4i"]
 bg_color = Color(0.23921569, 0.14901961, 0.08627451, 1)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_cxaqm"]
+atlas = ExtResource("3_h8iax")
+region = Rect2(826, 70, 265, 650)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h8iax"]
+atlas = ExtResource("3_h8iax")
+region = Rect2(1091, 70, 265, 650)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2k12o"]
+atlas = ExtResource("3_h8iax")
+region = Rect2(7, 70, 279, 650)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yvmgy"]
+atlas = ExtResource("3_h8iax")
+region = Rect2(286, 70, 279, 650)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u5amj"]
+atlas = ExtResource("3_h8iax")
+region = Rect2(1333, 70, 265, 650)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cnk4i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cxaqm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h8iax")
+}],
+"loop": 1,
+"name": &"padre_hablar",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2k12o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yvmgy")
+}],
+"loop": 1,
+"name": &"padre_hablar_2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5amj")
+}],
+"loop": 1,
+"name": &"padre_reposo",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxvtf"]
+atlas = ExtResource("2_cxaqm")
+region = Rect2(708, 443, 354, 443)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dhrja"]
+atlas = ExtResource("2_cxaqm")
+region = Rect2(0, 0, 354, 443)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0t4g6"]
+atlas = ExtResource("2_cxaqm")
+region = Rect2(354, 0, 354, 443)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sp4bo"]
+atlas = ExtResource("2_cxaqm")
+region = Rect2(1062, 0, 354, 443)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jxxjg"]
+atlas = ExtResource("2_cxaqm")
+region = Rect2(354, 443, 354, 443)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_py5sf"]
+atlas = ExtResource("2_cxaqm")
+region = Rect2(0, 443, 354, 443)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_akxv4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wxvtf")
+}],
+"loop": 1,
+"name": &"cantuna_feliz",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dhrja")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0t4g6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sp4bo")
+}],
+"loop": 1,
+"name": &"cantuna_hablar",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jxxjg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_py5sf")
+}],
+"loop": 1,
+"name": &"cantuna_pensar",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jxxjg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_py5sf")
+}],
+"loop": 1,
+"name": &"cantuna_pensar_2",
+"speed": 8.0
+}]
+
 [node name="CuadroDialogo" type="CanvasLayer" unique_id=1481477294]
+process_mode = 3
 layer = 10
 script = ExtResource("1_e5dwn")
+flip_derecha_por_defecto = true
 
 [node name="Panel" type="PanelContainer" parent="." unique_id=734027107]
 unique_name_in_owner = true
@@ -16,7 +144,9 @@ anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -31.0
+offset_left = 2.0
+offset_top = -170.0
+offset_right = -407.0
 grow_horizontal = 2
 grow_vertical = 0
 theme_override_styles/panel = SubResource("StyleBoxFlat_cnk4i")
@@ -46,3 +176,14 @@ bbcode_enabled = true
 [node name="Opciones" type="HBoxContainer" parent="Panel/Margen/Caja" unique_id=1650974107]
 unique_name_in_owner = true
 layout_mode = 2
+
+[node name="RetratoIzquierda" type="AnimatedSprite2D" parent="." unique_id=869742073]
+position = Vector2(201, 319.99997)
+scale = Vector2(1.1129668, 0.5951942)
+sprite_frames = SubResource("SpriteFrames_cnk4i")
+animation = &"padre_hablar"
+
+[node name="RetratoDerecha" type="AnimatedSprite2D" parent="." unique_id=417510972]
+position = Vector2(1125, 319)
+sprite_frames = SubResource("SpriteFrames_akxv4")
+animation = &"cantuna_pensar_2"

@@ -54,7 +54,7 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cnk4i"]
-radius = 80.0
+radius = 120.0
 
 [node name="ArbustoInteractivo" type="Node2D" unique_id=1813576841]
 y_sort_enabled = true
@@ -67,5 +67,4 @@ animation = &"arbusto_1"
 [node name="DeteccionPaso" type="Area2D" parent="." unique_id=812792463]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DeteccionPaso" unique_id=1128459468]
-position = Vector2(0, 8)
 shape = SubResource("CircleShape2D_cnk4i")

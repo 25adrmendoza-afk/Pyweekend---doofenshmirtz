@@ -1,26 +1,21 @@
-extends Node2D
+extends StaticBody2D
 
-@export var energia_minima: float = 0.7
-@export var energia_maxima: float = 1.4
-@export var duracion_ciclo: float = 1.2
+@export var energia_minima: float = 0.85
+@export var energia_maxima: float = 1.05
+@export var duracion_ciclo: float = 3.0
 @export var desfase_maximo: float = 0.6
 
-@onready var luz: PointLight2D = get_node_or_null("PointLight2D")
+@onready var luz: PointLight2D = $PointLight2D
+
+var _tiempo: float = 0.0
+var _desfase: float = 0.0
 
 func _ready() -> void:
-	if not luz:
+	_desfase = randf_range(0.0, desfase_maximo)
+
+func _process(delta: float) -> void:
+	if luz == null:
 		return
-
-	if desfase_maximo > 0.0:
-		await get_tree().create_timer(randf_range(0.0, desfase_maximo)).timeout
-		if not is_inside_tree() or not luz:
-			return
-
-	luz.energy = energia_minima
-	var tween := create_tween().set_loops()
-	tween.tween_property(luz, "energy", energia_maxima, duracion_ciclo * 0.5)\
-		.set_trans(Tween.TRANS_SINE)\
-		.set_ease(Tween.EASE_IN_OUT)
-	tween.tween_property(luz, "energy", energia_minima, duracion_ciclo * 0.5)\
-		.set_trans(Tween.TRANS_SINE)\
-		.set_ease(Tween.EASE_IN_OUT)
+	_tiempo += delta
+	var pulso := (sin((_tiempo + _desfase) * TAU / maxf(0.1, duracion_ciclo)) + 1.0) * 0.5
+	luz.energy = lerpf(energia_minima, energia_maxima, pulso)

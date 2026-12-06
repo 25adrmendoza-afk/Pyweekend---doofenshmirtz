@@ -1,49 +1,63 @@
 extends Control
 
-const URL_VOTO := "https://www.instagram.com/"  # cambiar por el enlace real
-const ESCENA_JUEGO := "res://espacio_retos/pueblo/pueblo.tscn"
+const RUTA_NIVEL_BASE := "res://espacio_capitan/niveles/nivel_base/escena/nivel_base.tscn"
 
-@onready var boton_jugar: Button = %BotonJugar
-@onready var boton_reiniciar: Button = %BotonReiniciar
-@onready var boton_votar: Button = %BotonVotar
-@onready var aviso: Label = %Aviso
-@onready var ventana_voto: PanelContainer = %VentanaVoto
-@onready var campo_codigo: LineEdit = %CampoCodigo
-@onready var boton_canjear: Button = %BotonCanjear
-@onready var boton_cerrar_voto: Button = %BotonCerrarVoto
-@onready var aviso_voto: Label = %AvisoVoto
+@onready var btn_jugar: BaseButton = get_node_or_null("%BotonJugar")
+@onready var btn_reiniciar: BaseButton = get_node_or_null("%BotonReiniciar")
+@onready var btn_votar: BaseButton = get_node_or_null("%BotonVotar")
+@onready var ventana_voto: Control = get_node_or_null("%VentanaVoto")
+@onready var campo_codigo: LineEdit = get_node_or_null("%CampoCodigo")
+@onready var aviso_voto: Label = get_node_or_null("%AvisoVoto")
+@onready var aviso_general: Label = get_node_or_null("%Aviso")
 
 func _ready() -> void:
-	boton_jugar.pressed.connect(_on_jugar)
-	boton_reiniciar.pressed.connect(_on_reiniciar)
-	boton_votar.pressed.connect(_on_votar)
-	boton_canjear.pressed.connect(_on_canjear)
-	boton_cerrar_voto.pressed.connect(_on_cerrar_voto)
-	campo_codigo.text_submitted.connect(func(_texto): _on_canjear())
-	ventana_voto.hide()
-	boton_reiniciar.disabled = not GameState.hay_nivel_en_curso()
-	boton_jugar.grab_focus()
+	if ventana_voto:
+		ventana_voto.visible = false
+	_actualizar_estado_reiniciar()
+	_actualizar_estado_voto()
 
-func _on_jugar() -> void:
-	if not ResourceLoader.exists(ESCENA_JUEGO):
-		aviso.text = "El juego todavía no está listo"
-		return
-	GameState.nueva_partida()
-	GameState.iniciar_nivel(ESCENA_JUEGO)
+func _on_boton_jugar_pressed() -> void:
+	var game_state := get_node_or_null("/root/GameState")
+	if game_state:
+		game_state.nueva_partida()
+		game_state.iniciar_nivel(RUTA_NIVEL_BASE)
+	else:
+		get_tree().change_scene_to_file(RUTA_NIVEL_BASE)
 
-func _on_reiniciar() -> void:
-	GameState.reiniciar_nivel()
+func _on_reiniciar_pressed() -> void:
+	var game_state := get_node_or_null("/root/GameState")
+	if game_state and game_state.hay_nivel_en_curso():
+		game_state.nueva_partida()
+		game_state.reiniciar_nivel()
+	elif aviso_general:
+		aviso_general.text = "Aún no hay un nivel en curso"
 
-func _on_votar() -> void:
-	OS.shell_open(URL_VOTO)
-	aviso_voto.text = "Vota en la publicación y escribe aquí el código para ganar una vida extra"
-	ventana_voto.show()
-	campo_codigo.grab_focus()
+func _on_votar_pressed() -> void:
+	if ventana_voto:
+		ventana_voto.visible = true
+		if aviso_voto:
+			aviso_voto.text = ""
+		if campo_codigo:
+			campo_codigo.text = ""
+			campo_codigo.grab_focus()
 
-func _on_canjear() -> void:
-	aviso_voto.text = GameState.reclamar_voto(campo_codigo.text)
-	campo_codigo.clear()
+func _on_canjear_pressed() -> void:
+	var game_state := get_node_or_null("/root/GameState")
+	if game_state and campo_codigo and aviso_voto:
+		aviso_voto.text = game_state.reclamar_voto(campo_codigo.text)
+		_actualizar_estado_voto()
 
-func _on_cerrar_voto() -> void:
-	ventana_voto.hide()
-	boton_votar.grab_focus()
+func _on_cerrar_voto_pressed() -> void:
+	if ventana_voto:
+		ventana_voto.visible = false
+
+func _actualizar_estado_reiniciar() -> void:
+	var game_state := get_node_or_null("/root/GameState")
+	if btn_reiniciar and game_state:
+		btn_reiniciar.disabled = not game_state.hay_nivel_en_curso()
+
+func _actualizar_estado_voto() -> void:
+	var game_state := get_node_or_null("/root/GameState")
+	if btn_votar and game_state and game_state.voto_reclamado:
+		btn_votar.disabled = true
+		btn_votar.text = "VOTADO (+1 VIDA)"

@@ -13,15 +13,19 @@
 [ext_resource type="PackedScene" uid="uid://di3x34mgmmn5g" path="res://espacio_jugador/escenas/cantuna.tscn" id="10_2k5mi"]
 
 [node name="Pueblo" type="Node2D" unique_id=2095177883]
+y_sort_enabled = true
 
 [node name="Fondos" type="Node2D" parent="." unique_id=1133062288]
+z_index = -10
 
 [node name="Fondo" type="Sprite2D" parent="Fondos" unique_id=962202794]
+z_index = -10
 scale = Vector2(1.3958334, 1.3958334)
 texture = ExtResource("1_faw8b")
 metadata/_edit_lock_ = true
 
 [node name="FondoI" type="Sprite2D" parent="Fondos" unique_id=1253665363]
+z_index = -10
 position = Vector2(-71, -402.00003)
 scale = Vector2(0.8340249, 0.8340249)
 texture = ExtResource("2_0dnvw")
@@ -32,89 +36,111 @@ metadata/_edit_lock_ = true
 y_sort_enabled = true
 
 [node name="Arboles" type="Node2D" parent="Objeto" unique_id=1430725429]
-z_as_relative = false
 y_sort_enabled = true
 
 [node name="ArbolCorral1" parent="Objeto/Arboles" unique_id=1642478316 instance=ExtResource("3_0dnvw")]
-z_as_relative = false
+y_sort_enabled = true
 position = Vector2(-452, 217.00002)
 scale = Vector2(0.6, 0.6)
 
 [node name="ArbolCorral2" parent="Objeto/Arboles" unique_id=185806424 instance=ExtResource("3_0dnvw")]
-position = Vector2(-635.99994, 62.000008)
+y_sort_enabled = true
+position = Vector2(-624, 149)
 scale = Vector2(0.7, 0.7)
 
 [node name="ArbolCorral3" parent="Objeto/Arboles" unique_id=2011160845 instance=ExtResource("3_0dnvw")]
-position = Vector2(-477, 192)
+y_sort_enabled = true
+position = Vector2(-169.00003, 365)
 scale = Vector2(0.8, 0.8)
 
 [node name="ArbolCorral4" parent="Objeto/Arboles" unique_id=903788315 instance=ExtResource("3_0dnvw")]
-position = Vector2(-511, 277)
+y_sort_enabled = true
+position = Vector2(215.99994, -1.9999924)
 scale = Vector2(0.8, 0.8)
 
 [node name="ArbolCorral5" parent="Objeto/Arboles" unique_id=974467441 instance=ExtResource("3_0dnvw")]
-position = Vector2(-175.00003, 231)
+y_sort_enabled = true
+position = Vector2(-360, 235)
 scale = Vector2(0.8, 0.8)
 
 [node name="ArbolCentro1" parent="Objeto/Arboles" unique_id=2129252293 instance=ExtResource("3_0dnvw")]
-position = Vector2(226, 381)
+y_sort_enabled = true
+position = Vector2(300, 378)
 scale = Vector2(0.8, 0.8)
 
 [node name="ArbolCentro2" parent="Objeto/Arboles" unique_id=1683719854 instance=ExtResource("3_0dnvw")]
-position = Vector2(335.99997, 409)
+y_sort_enabled = true
+position = Vector2(418, 360)
 scale = Vector2(0.9, 0.9)
 
 [node name="ArbolD1" parent="Objeto/Arboles" unique_id=1321410958 instance=ExtResource("3_0dnvw")]
-position = Vector2(712, 376)
+y_sort_enabled = true
+position = Vector2(682, 351)
 
 [node name="ArbolD2" parent="Objeto/Arboles" unique_id=123249004 instance=ExtResource("3_0dnvw")]
-position = Vector2(783, 124)
+y_sort_enabled = true
+position = Vector2(695, -42.999996)
 scale = Vector2(0.7, 0.7)
+
+[node name="Cantuna" type="Node2D" parent="Objeto/Arboles" unique_id=1388172390]
+y_sort_enabled = true
+
+[node name="Cantuna" parent="Objeto/Arboles/Cantuna" unique_id=1258401112 instance=ExtResource("10_2k5mi")]
+position = Vector2(-4, 0)
 
 [node name="Lumbreras" type="Node2D" parent="Objeto" unique_id=167074677]
 y_sort_enabled = true
 scale = Vector2(0.5, 0.5)
 
 [node name="Lumbrera" parent="Objeto/Lumbreras" unique_id=983811691 instance=ExtResource("4_p54o8")]
-position = Vector2(-320, 224)
+y_sort_enabled = true
+position = Vector2(-244, 224)
 
 [node name="Lumbrera2" parent="Objeto/Lumbreras" unique_id=88417765 instance=ExtResource("4_p54o8")]
-position = Vector2(-38, 582)
+y_sort_enabled = true
+position = Vector2(46, 566)
 
 [node name="Lumbrera3" parent="Objeto/Lumbreras" unique_id=37249001 instance=ExtResource("4_p54o8")]
-position = Vector2(-704, -48)
+y_sort_enabled = true
+position = Vector2(-686, -44)
 
 [node name="Lumbrera4" parent="Objeto/Lumbreras" unique_id=249425640 instance=ExtResource("4_p54o8")]
-position = Vector2(636, 138)
+y_sort_enabled = true
+position = Vector2(784, 200)
 
 [node name="Lumbrera5" parent="Objeto/Lumbreras" unique_id=618756152 instance=ExtResource("5_7obtm")]
-position = Vector2(256, -416)
+y_sort_enabled = true
+position = Vector2(246, -346)
 scale = Vector2(1.2, 1.2)
 
 [node name="Lumbrera6" parent="Objeto/Lumbreras" unique_id=1484632376 instance=ExtResource("5_7obtm")]
-position = Vector2(1200, -104)
+y_sort_enabled = true
+position = Vector2(1154, -146)
 scale = Vector2(1.2, 1.2)
 
 [node name="Lumbrera7" parent="Objeto/Lumbreras" unique_id=743716682 instance=ExtResource("5_7obtm")]
+y_sort_enabled = true
 position = Vector2(2006.0001, 126.000015)
 scale = Vector2(1.5, 1.5)
 
 [node name="Casas" type="Node2D" parent="Objeto" unique_id=1671097325]
 y_sort_enabled = true
 
-[node name="CasaFranciscano" parent="Objeto/Casas" unique_id=1960838505 instance=ExtResource("6_qkvv1")]
-position = Vector2(-88, -272)
-scale = Vector2(0.26, 0.26)
-skew = -0.036651913
-
 [node name="CasaMercado" parent="Objeto/Casas" unique_id=1933064016 instance=ExtResource("7_eai85")]
-position = Vector2(560, -223.99998)
-scale = Vector2(0.19, 0.19)
+y_sort_enabled = true
+position = Vector2(500, -248)
+scale = Vector2(0.22, 0.22)
+
+[node name="CasaFranciscano" parent="Objeto/Casas" unique_id=2113074924 instance=ExtResource("6_qkvv1")]
+y_sort_enabled = true
+position = Vector2(-100, -268)
+scale = Vector2(0.25, 0.25)
 
 [node name="Arbustos" type="Node2D" parent="Objeto" unique_id=1998102779]
 y_sort_enabled = true
 
 [node name="Arbusto_1" type="Node2D" parent="Objeto/Arbustos" unique_id=198634057]
+y_sort_enabled = true
 
 [node name="Arbusto3" parent="Objeto/Arbustos/Arbusto_1" unique_id=1471001947 instance=ExtResource("6_pcp7y")]
 position = Vector2(-423.8, 252.2)
@@ -125,7 +151,7 @@ position = Vector2(-445, 192)
 scale = Vector2(0.15, 0.15)
 
 [node name="Arbusto5" parent="Objeto/Arbustos/Arbusto_1" unique_id=957660569 instance=ExtResource("6_pcp7y")]
-position = Vector2(-494.00003, -123)
+position = Vector2(-485, -139)
 scale = Vector2(0.3, 0.3)
 
 [node name="Arbusto6" parent="Objeto/Arbustos/Arbusto_1" unique_id=355848642 instance=ExtResource("6_pcp7y")]
@@ -157,7 +183,7 @@ position = Vector2(864, -152)
 scale = Vector2(0.3, 0.3)
 
 [node name="Arbusto21" parent="Objeto/Arbustos/Arbusto_1" unique_id=1108762470 instance=ExtResource("6_pcp7y")]
-position = Vector2(-360, 144)
+position = Vector2(-402, 129)
 scale = Vector2(0.3, 0.3)
 
 [node name="Arbusto24" parent="Objeto/Arbustos/Arbusto_1" unique_id=999580861 instance=ExtResource("6_pcp7y")]
@@ -169,7 +195,7 @@ position = Vector2(1225, 269)
 scale = Vector2(0.3, 0.3)
 
 [node name="Arbusto23" parent="Objeto/Arbustos/Arbusto_1" unique_id=769411018 instance=ExtResource("6_pcp7y")]
-position = Vector2(-127.999985, 208)
+position = Vector2(-65, 336)
 scale = Vector2(0.2, 0.2)
 
 [node name="Arbusto25" parent="Objeto/Arbustos/Arbusto_1" unique_id=119408059 instance=ExtResource("6_pcp7y")]
@@ -217,39 +243,48 @@ position = Vector2(344, 128)
 scale = Vector2(0.2, 0.2)
 
 [node name="Arbus_2" type="Node2D" parent="Objeto/Arbustos" unique_id=851495654]
+y_sort_enabled = true
 
 [node name="ArbustoInteractivo" parent="Objeto/Arbustos/Arbus_2" unique_id=1813576841 instance=ExtResource("9_1qkc2")]
-position = Vector2(208, -112)
+y_sort_enabled = false
+position = Vector2(212, -2.0000076)
 scale = Vector2(0.2, 0.2)
 
 [node name="ArbustoInteractivo8" parent="Objeto/Arbustos/Arbus_2" unique_id=1170289960 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
 position = Vector2(-688, 176.00003)
 rotation = 4.0893064
 scale = Vector2(0.3, 0.3)
 skew = 0.43633232
 
 [node name="ArbustoInteractivo2" parent="Objeto/Arbustos/Arbus_2" unique_id=918274671 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
 position = Vector2(256.00006, 55.99997)
 scale = Vector2(0.30000004, 0.30000004)
 
 [node name="ArbustoInteractivo3" parent="Objeto/Arbustos/Arbus_2" unique_id=1167406279 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
 position = Vector2(216.00002, 200)
 scale = Vector2(0.3, 0.3)
 
 [node name="ArbustoInteractivo6" parent="Objeto/Arbustos/Arbus_2" unique_id=1397673243 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
 position = Vector2(784.00006, 344.00003)
 rotation = -2.4783676
 scale = Vector2(0.4, 0.4)
 
 [node name="ArbustoInteractivo7" parent="Objeto/Arbustos/Arbus_2" unique_id=1903367430 instance=ExtResource("9_1qkc2")]
-position = Vector2(-32, 295.99997)
+y_sort_enabled = false
+position = Vector2(-32.00001, 296)
 scale = Vector2(0.24, 0.24)
 
 [node name="ArbustoInteractivo4" parent="Objeto/Arbustos/Arbus_2" unique_id=1734635009 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
 position = Vector2(-192, 208)
 scale = Vector2(0.3, 0.3)
 
 [node name="ArbustoInteractivo5" parent="Objeto/Arbustos/Arbus_2" unique_id=2092252526 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
 position = Vector2(608, 248)
 scale = Vector2(0.15, 0.15)
 
@@ -418,19 +453,19 @@ polygon = PackedVector2Array(1012, -282, 1032, -255, 966, -241, 908, -237, 833, 
 polygon = PackedVector2Array(563, -341, 518, -332, 482, -327, 420, -338, 374, -339, 367, -369, 255, -362, 238, -331, 104, -336, 13, -314, 65, -382, 121, -403, 499, -401)
 
 [node name="CollisionPolygon2D21" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1414150796]
-polygon = PackedVector2Array(-190, -317, -198, -347, -233, -367, -289, -400, -707, -399, -711, -120, -653, -142, -618, -121, -595, -120, -569, -153, -565, -167, -538, -172, -504, -201, -519, -282, -436, -305, -427, -242, -387, -249, -351, -234, -333, -271, -294, -277, -244, -295)
+polygon = PackedVector2Array(-190, -317, -198, -347, -233, -367, -289, -400, -707, -399, -711, -120, -653, -142, -618, -121, -595, -120, -569, -153, -565, -167, -538, -172, -504, -201, -473, -238, -439, -245, -427, -242, -387, -249, -351, -234, -333, -271, -294, -277, -244, -295)
 
 [node name="CollisionPolygon2D22" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1326778109]
-polygon = PackedVector2Array(-223, 43, -224, -4, -209, -5, -209, 46, -157, 49, -160, 69, -207, 69, -213, 46)
+polygon = PackedVector2Array(-223, 43, -223, -2, -207, -1, -210, 46, -108, 50, -106, 70, -222, 69, -223, 46)
 
 [node name="CollisionPolygon2D23" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1026308825]
-polygon = PackedVector2Array(-45, 68, -43, 45, -32, 46, 57, 48, 58, -5, 73, -4, 74, 69)
+polygon = PackedVector2Array(-45, 68, -43, 45, -32, 46, 57, 48, 60, -1, 72, 0, 74, 69)
 
 [node name="CollisionPolygon2D24" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=9723726]
-polygon = PackedVector2Array(60, -27, 73, -27, 71, -104, -49, -105, -48, -83, 57, -80)
+polygon = PackedVector2Array(61, -34, 73, -33, 71, -104, -49, -105, -48, -83, 57, -80)
 
 [node name="CollisionPolygon2D25" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1300332139]
-polygon = PackedVector2Array(-223, -26, -207, -25, -209, -81, -101, -82, -103, -106, -224, -106)
+polygon = PackedVector2Array(-223, -32, -207, -33, -209, -81, -101, -82, -103, -106, -224, -106)
 
 [node name="CollisionPolygon2D26" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=322159915]
 polygon = PackedVector2Array(1080, 136, 1080, 80, 1000, 56, 976, 128, 1064, 152)
@@ -441,13 +476,8 @@ polygon = PackedVector2Array(-424, 56, -400, 64, -400, 24, -448, 0, -456, 8, -41
 [node name="CollisionPolygon2D28" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1359956102]
 polygon = PackedVector2Array(272, -288, 360, -296, 320, -320, 368, -328, 360, -360, 256, -360, 248, -336, 272, -328, 296, -328)
 
-[node name="Cantuna" type="Node2D" parent="Objeto" unique_id=8091252]
-scale = Vector2(0.18, 0.18)
-
-[node name="Cantuna" parent="Objeto/Cantuna" unique_id=744245245 instance=ExtResource("10_2k5mi")]
-position = Vector2(-144, -32)
-
 [node name="Node2D" type="Node2D" parent="." unique_id=954505643]
+y_sort_enabled = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="Node2D" unique_id=709288400]
 
@@ -455,5 +485,5 @@ position = Vector2(-144, -32)
 position = Vector2(-8, 0)
 polygon = PackedVector2Array(-632, 48, -464, 48, -480, -48, -600, -56, -656, -48)
 
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Node2D/StaticBody2D" unique_id=1386030653]
-polygon = PackedVector2Array(344, 56, 272, -72, 472, -80, 544, 40)
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Node2D/StaticBody2D" unique_id=1660184378]
+polygon = PackedVector2Array(459, 75, 470, 65, 458, 51, 458, 40, 502, 39, 517, 30, 518, 6, 471, -63, 308, -61, 309, -36, 355, 41, 372, 44, 380, 54, 397, 54)

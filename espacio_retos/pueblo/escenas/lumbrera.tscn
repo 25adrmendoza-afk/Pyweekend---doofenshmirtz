@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cna8e6npluntr"]
 
 [ext_resource type="Script" uid="uid://cpbgqu1kgglrb" path="res://espacio_retos/pueblo/scripts/lumbrera.gd" id="1_cbx0u"]
-[ext_resource type="Texture2D" uid="uid://clwfbetxyqn2l" path="res://espacio_arte_ui/objetos/lumbreras.png" id="1_ydgjr"]
+[ext_resource type="Texture2D" uid="uid://clwfbetxyqn2l" path="res://espacio_arte_ui/objetos/nivel_base/lumbreras.png" id="1_ydgjr"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cbx0u"]
 atlas = ExtResource("1_ydgjr")
@@ -18,40 +18,34 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_ydgjr"]
-radius = 15.556351
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oco13"]
+size = Vector2(39.000008, 14.863968)
 
-[sub_resource type="Gradient" id="Gradient_ydgjr"]
-interpolation_color_space = 1
-offsets = PackedFloat32Array(0.03125, 1)
+[sub_resource type="Gradient" id="Gradient_de01d"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_a2ntr"]
-gradient = SubResource("Gradient_ydgjr")
-width = 256
-height = 256
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_hedls"]
+gradient = SubResource("Gradient_de01d")
 fill = 1
-fill_from = Vector2(0.5260417, 0)
-fill_to = Vector2(0.515625, 1)
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
 
 [node name="Lumbrera" type="StaticBody2D" unique_id=983811691]
+position = Vector2(0, -70)
 script = ExtResource("1_cbx0u")
 
 [node name="AnimacionLumbrera" type="AnimatedSprite2D" parent="." unique_id=2076751871]
-position = Vector2(109, 94)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_q1rc1")
 animation = &"lumbrera"
 
 [node name="ColisionLumbrera" type="CollisionShape2D" parent="." unique_id=566719747]
-position = Vector2(104, 148)
-rotation = 0.7853982
-shape = SubResource("CircleShape2D_ydgjr")
+position = Vector2(-5.5, 61.431984)
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_oco13")
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=645010533]
-position = Vector2(128, 79.5)
-scale = Vector2(0.06250001, 0.08984376)
-color = Color(1, 0.9529412, 0.76862746, 1)
-energy = 1.59
-blend_mode = 2
+scale = Vector2(1.8, 1.8)
+color = Color(1, 0.8352941, 0.5411765, 1)
 shadow_color = Color(0, 0, 0, 1)
-texture = SubResource("GradientTexture2D_a2ntr")
+texture = SubResource("GradientTexture2D_hedls")

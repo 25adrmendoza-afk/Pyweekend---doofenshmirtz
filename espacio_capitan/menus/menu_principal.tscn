@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d3mmbcivumldd" path="res://espacio_capitan/menus/menu_principal.gd" id="1_4jnql"]
 [ext_resource type="Theme" uid="uid://76ds32qo0c4g" path="res://espacio_arte_ui/ui/tema_juego.tres" id="1_way0v"]
-[ext_resource type="Texture2D" uid="uid://csamjgmpru7bw" path="res://espacio_arte_ui/ui/fondo_menu.jpeg" id="3_yj0u7"]
+[ext_resource type="Texture2D" uid="uid://csamjgmpru7bw" path="res://espacio_arte_ui/objetos/fondo_menu.jpeg" id="3_yj0u7"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_34veg"]
 bg_color = Color(0.42956328, 0.25969335, 0.11469693, 1)
@@ -144,3 +144,5 @@ text = "CANJEAR"
 unique_name_in_owner = true
 layout_mode = 2
 text = "CERRAR"
+
+[connection signal="pressed" from="centro/Lienzo/Columna/BotonJugar" to="." method="_on_boton_jugar_pressed"]

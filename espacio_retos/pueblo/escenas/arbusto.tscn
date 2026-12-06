@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c7u1v4ab6w258"]
 
 [ext_resource type="Script" uid="uid://cmonmi1u7wsg2" path="res://espacio_retos/pueblo/scripts/arbusto.gd" id="1_ry5wh"]
-[ext_resource type="Texture2D" uid="uid://bw7uw5nycbopn" path="res://espacio_arte_ui/objetos/Arbustosmovimiento.png" id="2_44h2v"]
+[ext_resource type="Texture2D" uid="uid://bw7uw5nycbopn" path="res://espacio_arte_ui/objetos/nivel_base/Arbustosmovimiento.png" id="2_44h2v"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a2ntr"]
 atlas = ExtResource("2_44h2v")
@@ -56,13 +56,14 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_akxv4"]
 radius = 112.21854
 
-[node name="Arbusto" type="Area2D" unique_id=1087087122]
-script = ExtResource("1_ry5wh")
+[node name="Node2D" type="Node2D" unique_id=1576956208]
 
 [node name="AnimacionArbusto" type="AnimatedSprite2D" parent="." unique_id=1180513426]
 sprite_frames = SubResource("SpriteFrames_akxv4")
 animation = &"movimiento_arbusto"
 
-[node name="ColisionArbusto" type="CollisionShape2D" parent="." unique_id=1946009233]
-position = Vector2(-4, -28)
+[node name="ZonaCercania" type="Area2D" parent="." unique_id=1087087122]
+script = ExtResource("1_ry5wh")
+
+[node name="ColisionArbusto" type="CollisionShape2D" parent="ZonaCercania" unique_id=1946009233]
 shape = SubResource("CircleShape2D_akxv4")

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bm8a3wsuonjai"]
+
+[ext_resource type="Script" uid="uid://dgnhys3cnmvqp" path="res://espacio_capitan/niveles/nivel_base/script/nivel_base.gd" id="1_q04aw"]
+[ext_resource type="PackedScene" uid="uid://wtvwitc76q0q" path="res://espacio_retos/pueblo/escenas/pueblo.tscn" id="1_vt5us"]
+[ext_resource type="Script" uid="uid://cp3gf7l4isnug" path="res://espacio_capitan/niveles/nivel_base/script/flecha_guia.gd" id="3_4k1c6"]
+
+[node name="NivelBase" type="Node2D" unique_id=689195164]
+script = ExtResource("1_q04aw")
+
+[node name="Pueblo" parent="." unique_id=2095177883 instance=ExtResource("1_vt5us")]
+position = Vector2(33, 84)
+
+[node name="CamaraNivel" type="Camera2D" parent="." unique_id=2100687313]
+
+[node name="FlechaGuia" type="Node2D" parent="." unique_id=1242517629]
+script = ExtResource("3_4k1c6")
+
+[node name="Polygon2D" type="Polygon2D" parent="FlechaGuia" unique_id=447826287]
+position = Vector2(57, -98)
+scale = Vector2(2, 1)
+color = Color(1, 0.8784314, 0.2, 1)
+antialiased = true
+polygon = PackedVector2Array(-14, -6, 2, -6, 2, -13, 20, 0, 2, 13, 2, 6, -14, 6)
