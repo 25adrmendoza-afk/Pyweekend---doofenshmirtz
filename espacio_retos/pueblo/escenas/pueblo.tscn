@@ -1,0 +1,489 @@
+[gd_scene format=3 uid="uid://wtvwitc76q0q"]
+
+[ext_resource type="Texture2D" uid="uid://cufy2qwleskem" path="res://espacio_arte_ui/mapa/fondo2.jpeg" id="1_faw8b"]
+[ext_resource type="Texture2D" uid="uid://riry75n3eq8i" path="res://espacio_arte_ui/mapa/fondo1.jpeg" id="2_0dnvw"]
+[ext_resource type="PackedScene" uid="uid://olgvewqju26v" path="res://espacio_retos/pueblo/escenas/arbol.tscn" id="3_0dnvw"]
+[ext_resource type="PackedScene" uid="uid://cna8e6npluntr" path="res://espacio_retos/pueblo/escenas/lumbrera.tscn" id="4_p54o8"]
+[ext_resource type="PackedScene" uid="uid://yfsnac5eccom" path="res://espacio_retos/pueblo/escenas/lumbreraInvertida.tscn" id="5_7obtm"]
+[ext_resource type="PackedScene" uid="uid://c7u1v4ab6w258" path="res://espacio_retos/pueblo/escenas/arbusto.tscn" id="6_pcp7y"]
+[ext_resource type="PackedScene" uid="uid://dfsdqtx2x8qyo" path="res://espacio_retos/pueblo/escenas/casa_franciscano.tscn" id="6_qkvv1"]
+[ext_resource type="PackedScene" uid="uid://dtlu35xsm1dgl" path="res://espacio_retos/pueblo/escenas/casa_mercado.tscn" id="7_eai85"]
+[ext_resource type="PackedScene" uid="uid://d3t27o1hm6h3d" path="res://espacio_retos/pueblo/escenas/arbusto_2.tscn" id="9_1qkc2"]
+[ext_resource type="PackedScene" uid="uid://jmuvqpjd4sin" path="res://espacio_retos/pueblo/escenas/rieles_cueva.tscn" id="9_eai85"]
+[ext_resource type="PackedScene" uid="uid://di3x34mgmmn5g" path="res://espacio_jugador/escenas/cantuna.tscn" id="10_2k5mi"]
+
+[node name="Pueblo" type="Node2D" unique_id=2095177883]
+y_sort_enabled = true
+
+[node name="Fondos" type="Node2D" parent="." unique_id=1133062288]
+z_index = -10
+
+[node name="Fondo" type="Sprite2D" parent="Fondos" unique_id=962202794]
+z_index = -10
+scale = Vector2(1.3958334, 1.3958334)
+texture = ExtResource("1_faw8b")
+metadata/_edit_lock_ = true
+
+[node name="FondoI" type="Sprite2D" parent="Fondos" unique_id=1253665363]
+z_index = -10
+position = Vector2(-71, -402.00003)
+scale = Vector2(0.8340249, 0.8340249)
+texture = ExtResource("2_0dnvw")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="Objeto" type="Node2D" parent="." unique_id=2062500400]
+y_sort_enabled = true
+
+[node name="Arboles" type="Node2D" parent="Objeto" unique_id=1430725429]
+y_sort_enabled = true
+
+[node name="ArbolCorral1" parent="Objeto/Arboles" unique_id=1642478316 instance=ExtResource("3_0dnvw")]
+y_sort_enabled = true
+position = Vector2(-452, 217.00002)
+scale = Vector2(0.6, 0.6)
+
+[node name="ArbolCorral2" parent="Objeto/Arboles" unique_id=185806424 instance=ExtResource("3_0dnvw")]
+y_sort_enabled = true
+position = Vector2(-624, 149)
+scale = Vector2(0.7, 0.7)
+
+[node name="ArbolCorral3" parent="Objeto/Arboles" unique_id=2011160845 instance=ExtResource("3_0dnvw")]
+y_sort_enabled = true
+position = Vector2(-169.00003, 365)
+scale = Vector2(0.8, 0.8)
+
+[node name="ArbolCorral4" parent="Objeto/Arboles" unique_id=903788315 instance=ExtResource("3_0dnvw")]
+y_sort_enabled = true
+position = Vector2(215.99994, -1.9999924)
+scale = Vector2(0.8, 0.8)
+
+[node name="ArbolCorral5" parent="Objeto/Arboles" unique_id=974467441 instance=ExtResource("3_0dnvw")]
+y_sort_enabled = true
+position = Vector2(-360, 235)
+scale = Vector2(0.8, 0.8)
+
+[node name="ArbolCentro1" parent="Objeto/Arboles" unique_id=2129252293 instance=ExtResource("3_0dnvw")]
+y_sort_enabled = true
+position = Vector2(300, 378)
+scale = Vector2(0.8, 0.8)
+
+[node name="ArbolCentro2" parent="Objeto/Arboles" unique_id=1683719854 instance=ExtResource("3_0dnvw")]
+y_sort_enabled = true
+position = Vector2(418, 360)
+scale = Vector2(0.9, 0.9)
+
+[node name="ArbolD1" parent="Objeto/Arboles" unique_id=1321410958 instance=ExtResource("3_0dnvw")]
+y_sort_enabled = true
+position = Vector2(682, 351)
+
+[node name="ArbolD2" parent="Objeto/Arboles" unique_id=123249004 instance=ExtResource("3_0dnvw")]
+y_sort_enabled = true
+position = Vector2(695, -42.999996)
+scale = Vector2(0.7, 0.7)
+
+[node name="Cantuna" type="Node2D" parent="Objeto/Arboles" unique_id=1388172390]
+y_sort_enabled = true
+
+[node name="Cantuna" parent="Objeto/Arboles/Cantuna" unique_id=1258401112 instance=ExtResource("10_2k5mi")]
+position = Vector2(-4, 0)
+
+[node name="Lumbreras" type="Node2D" parent="Objeto" unique_id=167074677]
+y_sort_enabled = true
+scale = Vector2(0.5, 0.5)
+
+[node name="Lumbrera" parent="Objeto/Lumbreras" unique_id=983811691 instance=ExtResource("4_p54o8")]
+y_sort_enabled = true
+position = Vector2(-244, 224)
+
+[node name="Lumbrera2" parent="Objeto/Lumbreras" unique_id=88417765 instance=ExtResource("4_p54o8")]
+y_sort_enabled = true
+position = Vector2(46, 566)
+
+[node name="Lumbrera3" parent="Objeto/Lumbreras" unique_id=37249001 instance=ExtResource("4_p54o8")]
+y_sort_enabled = true
+position = Vector2(-686, -44)
+
+[node name="Lumbrera4" parent="Objeto/Lumbreras" unique_id=249425640 instance=ExtResource("4_p54o8")]
+y_sort_enabled = true
+position = Vector2(784, 200)
+
+[node name="Lumbrera5" parent="Objeto/Lumbreras" unique_id=618756152 instance=ExtResource("5_7obtm")]
+y_sort_enabled = true
+position = Vector2(246, -346)
+scale = Vector2(1.2, 1.2)
+
+[node name="Lumbrera6" parent="Objeto/Lumbreras" unique_id=1484632376 instance=ExtResource("5_7obtm")]
+y_sort_enabled = true
+position = Vector2(1154, -146)
+scale = Vector2(1.2, 1.2)
+
+[node name="Lumbrera7" parent="Objeto/Lumbreras" unique_id=743716682 instance=ExtResource("5_7obtm")]
+y_sort_enabled = true
+position = Vector2(2006.0001, 126.000015)
+scale = Vector2(1.5, 1.5)
+
+[node name="Casas" type="Node2D" parent="Objeto" unique_id=1671097325]
+y_sort_enabled = true
+
+[node name="CasaMercado" parent="Objeto/Casas" unique_id=1933064016 instance=ExtResource("7_eai85")]
+y_sort_enabled = true
+position = Vector2(500, -248)
+scale = Vector2(0.22, 0.22)
+
+[node name="CasaFranciscano" parent="Objeto/Casas" unique_id=2113074924 instance=ExtResource("6_qkvv1")]
+y_sort_enabled = true
+position = Vector2(-100, -268)
+scale = Vector2(0.25, 0.25)
+
+[node name="Arbustos" type="Node2D" parent="Objeto" unique_id=1998102779]
+y_sort_enabled = true
+
+[node name="Arbusto_1" type="Node2D" parent="Objeto/Arbustos" unique_id=198634057]
+y_sort_enabled = true
+
+[node name="Arbusto3" parent="Objeto/Arbustos/Arbusto_1" unique_id=1471001947 instance=ExtResource("6_pcp7y")]
+position = Vector2(-423.8, 252.2)
+scale = Vector2(0.09, 0.09)
+
+[node name="Arbusto4" parent="Objeto/Arbustos/Arbusto_1" unique_id=1188983076 instance=ExtResource("6_pcp7y")]
+position = Vector2(-445, 192)
+scale = Vector2(0.15, 0.15)
+
+[node name="Arbusto5" parent="Objeto/Arbustos/Arbusto_1" unique_id=957660569 instance=ExtResource("6_pcp7y")]
+position = Vector2(-485, -139)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto6" parent="Objeto/Arbustos/Arbusto_1" unique_id=355848642 instance=ExtResource("6_pcp7y")]
+position = Vector2(112, 232)
+scale = Vector2(0.2, 0.2)
+
+[node name="Arbusto22" parent="Objeto/Arbustos/Arbusto_1" unique_id=1863834166 instance=ExtResource("6_pcp7y")]
+position = Vector2(134.4, 278.4)
+scale = Vector2(0.040000003, 0.040000003)
+
+[node name="Arbusto10" parent="Objeto/Arbustos/Arbusto_1" unique_id=2142185107 instance=ExtResource("6_pcp7y")]
+position = Vector2(223.00003, 339)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto11" parent="Objeto/Arbustos/Arbusto_1" unique_id=409687853 instance=ExtResource("6_pcp7y")]
+position = Vector2(716, 167)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto13" parent="Objeto/Arbustos/Arbusto_1" unique_id=971696643 instance=ExtResource("6_pcp7y")]
+position = Vector2(925, 12)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto14" parent="Objeto/Arbustos/Arbusto_1" unique_id=2008551972 instance=ExtResource("6_pcp7y")]
+position = Vector2(1086, -125)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto12" parent="Objeto/Arbustos/Arbusto_1" unique_id=1799360058 instance=ExtResource("6_pcp7y")]
+position = Vector2(864, -152)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto21" parent="Objeto/Arbustos/Arbusto_1" unique_id=1108762470 instance=ExtResource("6_pcp7y")]
+position = Vector2(-402, 129)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto24" parent="Objeto/Arbustos/Arbusto_1" unique_id=999580861 instance=ExtResource("6_pcp7y")]
+position = Vector2(463.99994, 200)
+scale = Vector2(0.2, 0.2)
+
+[node name="Arbusto20" parent="Objeto/Arbustos/Arbusto_1" unique_id=1002156082 instance=ExtResource("6_pcp7y")]
+position = Vector2(1225, 269)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto23" parent="Objeto/Arbustos/Arbusto_1" unique_id=769411018 instance=ExtResource("6_pcp7y")]
+position = Vector2(-65, 336)
+scale = Vector2(0.2, 0.2)
+
+[node name="Arbusto25" parent="Objeto/Arbustos/Arbusto_1" unique_id=119408059 instance=ExtResource("6_pcp7y")]
+position = Vector2(584, 256)
+scale = Vector2(0.15, 0.15)
+
+[node name="Arbusto19" parent="Objeto/Arbustos/Arbusto_1" unique_id=259512663 instance=ExtResource("6_pcp7y")]
+position = Vector2(1206, 294)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto18" parent="Objeto/Arbustos/Arbusto_1" unique_id=1551516298 instance=ExtResource("6_pcp7y")]
+position = Vector2(1184, 279)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto17" parent="Objeto/Arbustos/Arbusto_1" unique_id=472779650 instance=ExtResource("6_pcp7y")]
+position = Vector2(722, 136)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto16" parent="Objeto/Arbustos/Arbusto_1" unique_id=495090669 instance=ExtResource("6_pcp7y")]
+position = Vector2(904.00006, 144)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto15" parent="Objeto/Arbustos/Arbusto_1" unique_id=114278248 instance=ExtResource("6_pcp7y")]
+position = Vector2(929, -297)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto9" parent="Objeto/Arbustos/Arbusto_1" unique_id=864786930 instance=ExtResource("6_pcp7y")]
+position = Vector2(585, 326)
+scale = Vector2(0.3, 0.3)
+
+[node name="Arbusto8" parent="Objeto/Arbustos/Arbusto_1" unique_id=35066373 instance=ExtResource("6_pcp7y")]
+position = Vector2(-456, -16)
+scale = Vector2(0.2, 0.2)
+
+[node name="Arbusto7" parent="Objeto/Arbustos/Arbusto_1" unique_id=1008649688 instance=ExtResource("6_pcp7y")]
+position = Vector2(-326, 228.00002)
+scale = Vector2(0.15, 0.15)
+
+[node name="Arbusto2" parent="Objeto/Arbustos/Arbusto_1" unique_id=1955774953 instance=ExtResource("6_pcp7y")]
+position = Vector2(-368, 32)
+scale = Vector2(0.16, 0.16)
+
+[node name="Arbusto" parent="Objeto/Arbustos/Arbusto_1" unique_id=1087087122 instance=ExtResource("6_pcp7y")]
+position = Vector2(344, 128)
+scale = Vector2(0.2, 0.2)
+
+[node name="Arbus_2" type="Node2D" parent="Objeto/Arbustos" unique_id=851495654]
+y_sort_enabled = true
+
+[node name="ArbustoInteractivo" parent="Objeto/Arbustos/Arbus_2" unique_id=1813576841 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
+position = Vector2(212, -2.0000076)
+scale = Vector2(0.2, 0.2)
+
+[node name="ArbustoInteractivo8" parent="Objeto/Arbustos/Arbus_2" unique_id=1170289960 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
+position = Vector2(-688, 176.00003)
+rotation = 4.0893064
+scale = Vector2(0.3, 0.3)
+skew = 0.43633232
+
+[node name="ArbustoInteractivo2" parent="Objeto/Arbustos/Arbus_2" unique_id=918274671 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
+position = Vector2(256.00006, 55.99997)
+scale = Vector2(0.30000004, 0.30000004)
+
+[node name="ArbustoInteractivo3" parent="Objeto/Arbustos/Arbus_2" unique_id=1167406279 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
+position = Vector2(216.00002, 200)
+scale = Vector2(0.3, 0.3)
+
+[node name="ArbustoInteractivo6" parent="Objeto/Arbustos/Arbus_2" unique_id=1397673243 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
+position = Vector2(784.00006, 344.00003)
+rotation = -2.4783676
+scale = Vector2(0.4, 0.4)
+
+[node name="ArbustoInteractivo7" parent="Objeto/Arbustos/Arbus_2" unique_id=1903367430 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
+position = Vector2(-32.00001, 296)
+scale = Vector2(0.24, 0.24)
+
+[node name="ArbustoInteractivo4" parent="Objeto/Arbustos/Arbus_2" unique_id=1734635009 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
+position = Vector2(-192, 208)
+scale = Vector2(0.3, 0.3)
+
+[node name="ArbustoInteractivo5" parent="Objeto/Arbustos/Arbus_2" unique_id=2092252526 instance=ExtResource("9_1qkc2")]
+y_sort_enabled = false
+position = Vector2(608, 248)
+scale = Vector2(0.15, 0.15)
+
+[node name="Carrito" type="Node2D" parent="Objeto" unique_id=1051075898]
+y_sort_enabled = true
+
+[node name="RielesCueva" parent="Objeto/Carrito" unique_id=1795095353 instance=ExtResource("9_eai85")]
+position = Vector2(-456, -224)
+scale = Vector2(0.5, 0.5)
+
+[node name="ColisionesPiedras" type="Node2D" parent="Objeto" unique_id=385028802]
+
+[node name="PiedraPequenas" type="Node2D" parent="Objeto/ColisionesPiedras" unique_id=482487088]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Objeto/ColisionesPiedras/PiedraPequenas" unique_id=311750390]
+collision_layer = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=2012350737]
+polygon = PackedVector2Array(-296, 195, -290, 187, -281, 184, -276, 186, -268, 196, -280, 200)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=1721438139]
+polygon = PackedVector2Array(-288, 155, -269, 146, -274, 129, -284, 127, -293, 130, -295, 123, -311, 116, -317, 116, -331, 121, -334, 127, -335, 131, -328, 136, -324, 144, -326, 148, -317, 149, -313, 152, -307, 150, -301, 152, -296, 156)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=1381633169]
+polygon = PackedVector2Array(-165, 146, -163, 141, -158, 135, -148, 134, -145, 138, -140, 145, -145, 151, -153, 151)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=61562473]
+polygon = PackedVector2Array(-454, 274, -458, 281, -474, 280, -487, 278, -490, 270, -490, 258, -492, 255, -494, 250, -502, 253, -513, 249, -522, 245, -530, 241, -523, 226, -507, 221, -496, 222, -486, 228, -478, 240, -474, 245, -482, 249, -477, 256, -475, 261, -469, 261)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=2015277072]
+polygon = PackedVector2Array(-558, 275, -553, 271, -558, 259, -569, 259, -577, 259, -575, 270, -576, 277)
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=2046909024]
+polygon = PackedVector2Array(-366, -54, -364, -61, -354, -68, -346, -85, -335, -93, -314, -86, -305, -70, -317, -57, -336, -59, -335, -54, -346, -48)
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=1122716792]
+polygon = PackedVector2Array(-337, 19, -332, 11, -327, 7, -318, 10, -314, 16, -320, 22, -328, 23)
+
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=1664591361]
+polygon = PackedVector2Array(114, -278, 122, -285, 108, -295, 102, -303, 100, -310, 101, -323, 104, -332, 94, -329, 90, -320, 89, -308, 88, -301, 89, -293, 94, -289, 100, -282)
+
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=385069749]
+polygon = PackedVector2Array(563, -280, 568, -292, 572, -294, 583, -289, 596, -287, 610, -284, 645, -278, 656, -272, 645, -264, 630, -260, 613, -264, 587, -272, 577, -270)
+
+[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=30426630]
+polygon = PackedVector2Array(7, 224, 3, 215, 10, 206, 19, 201, 25, 192, 33, 180, 54, 177, 76, 168, 99, 160, 110, 178, 109, 185, 86, 192, 60, 204, 38, 213, 32, 217, 35, 226, 21, 221)
+
+[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=246881126]
+polygon = PackedVector2Array(-105, 278, -112, 252, -89, 248, -63, 246, -36, 247, -8, 252, 1, 252, 16, 272, -4, 279, -29, 277, -74, 277)
+
+[node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=832914390]
+polygon = PackedVector2Array(-273, 296, -271, 311, -285, 322, -305, 327, -344, 321, -342, 302, -338, 299, -322, 306, -304, 307, -286, 302)
+
+[node name="CollisionPolygon2D13" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=50859525]
+polygon = PackedVector2Array(-344, 295, -347, 277, -333, 271, -325, 266, -307, 266, -280, 268, -272, 273, -276, 291, -296, 281, -309, 282, -324, 285, -344, 295)
+
+[node name="CollisionPolygon2D14" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=561323552]
+polygon = PackedVector2Array(73, 271, 59, 252, 94, 247, 122, 247, 144, 232, 166, 220, 196, 222, 232, 224, 245, 220, 240, 196, 267, 187, 334, 184, 375, 186, 422, 214, 461, 216, 509, 208, 550, 188, 520, 184, 475, 171, 448, 156, 452, 132, 494, 144, 542, 148, 549, 187, 556, 212, 517, 235, 451, 249, 398, 231, 357, 212, 310, 212, 279, 212, 264, 217, 238, 246, 183, 245, 169, 243, 142, 264)
+
+[node name="CollisionPolygon2D15" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=777454770]
+polygon = PackedVector2Array(921, -41, 935, -61, 957, -45, 984, -38, 1018, -24, 1062, -31, 1088, -31, 1058, -15, 1030, -7, 997, -3, 977, -10, 954, -22)
+
+[node name="CollisionPolygon2D16" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=812626198]
+polygon = PackedVector2Array(835, -202, 842, -209, 836, -217, 830, -222, 826, -231, 820, -239, 811, -245, 801, -249, 785, -252, 772, -256, 757, -257, 749, -244, 755, -239, 770, -239, 783, -236, 800, -232, 811, -229, 815, -224, 821, -216, 828, -209)
+
+[node name="CollisionPolygon2D17" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=370591494]
+polygon = PackedVector2Array(168, 104, 236, 81, 216, 51, 144, 80)
+
+[node name="CollisionPolygon2D18" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=276802033]
+polygon = PackedVector2Array(960, -104, 960, -144, 912, -160, 856, -208, 888, -240, 832, -208, 832, -176, 872, -136)
+
+[node name="CollisionPolygon2D19" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=1119188773]
+polygon = PackedVector2Array(848, 48, 856, 8, 872, 16, 896, 32, 944, 40, 920, 64)
+
+[node name="CollisionPolygon2D20" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=1007499957]
+polygon = PackedVector2Array(800, 168, 816, 152, 776, 120, 744, 128, 752, 144, 768, 168, 792, 168)
+
+[node name="CollisionPolygon2D21" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=195039217]
+polygon = PackedVector2Array(664, 112, 696, 96, 672, 72, 648, 88)
+
+[node name="CollisionPolygon2D22" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=2052135608]
+polygon = PackedVector2Array(216, 304, 200, 296, 208, 272, 224, 264, 240, 272, 264, 264, 288, 256, 320, 256, 360, 264, 400, 280, 440, 288, 464, 280, 472, 288, 456, 288, 432, 296, 392, 288, 360, 272, 312, 264, 280, 264, 248, 288, 240, 296)
+
+[node name="CollisionPolygon2D23" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=818300254]
+polygon = PackedVector2Array(528, 280, 552, 264, 568, 256, 568, 264, 552, 272)
+
+[node name="CollisionPolygon2D24" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=683545748]
+polygon = PackedVector2Array(560, 288, 584, 264, 608, 264, 616, 280, 592, 296, 576, 304)
+
+[node name="CollisionPolygon2D25" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=1247466608]
+polygon = PackedVector2Array(0, 160, 24, 168, 40, 160, 24, 144)
+
+[node name="CollisionPolygon2D26" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=1751798190]
+polygon = PackedVector2Array(48, 232, 56, 224, 72, 208, 88, 208, 128, 200, 144, 184, 160, 176, 160, 184, 136, 208, 112, 208, 88, 216)
+
+[node name="CollisionPolygon2D27" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=1553277314]
+polygon = PackedVector2Array(120, 120, 112, 120, 128, 104, 152, 112, 168, 104, 176, 104, 184, 112, 160, 120, 136, 120)
+
+[node name="CollisionPolygon2D28" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraPequenas/StaticBody2D" unique_id=965162641]
+polygon = PackedVector2Array(-176, 176, -192, 152, -208, 144, -248, 120, -296, 112, -320, 96, -368, 88, -416, 64, -376, 72, -352, 80, -336, 72, -328, 72, -344, 56, -360, 48, -344, 48, -336, 56, -320, 64, -312, 80, -312, 88, -296, 96, -272, 104, -248, 112, -192, 144, -176, 152)
+
+[node name="PiedraGrande" type="Node2D" parent="Objeto/ColisionesPiedras" unique_id=277433251]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Objeto/ColisionesPiedras/PiedraGrande" unique_id=1897487988]
+collision_layer = 4
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1759959056]
+polygon = PackedVector2Array(-712, 316, -711, 199, -659, 207, -635, 190, -588, 272, -544, 300, -482, 300, -451, 283, -379, 280, -348, 278, -345, 323, -365, 331, -383, 323, -422, 331, -455, 354, -455, 354, -479, 364, -511, 375, -563, 371, -598, 347, -635, 327)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=233305180]
+position = Vector2(0, 8)
+polygon = PackedVector2Array(-265, 311, -268, 263, -201, 242, -167, 231, -151, 235, -130, 249, -97, 295, -124, 303, -178, 301, -235, 312)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1798801366]
+polygon = PackedVector2Array(-432, -72, -432, -104, -364, -101, -332, -122, -329, -151, -316, -179, -287, -196, -282, -244, -273, -278, -264, -249, -265, -228, -273, -177, -309, -145, -313, -106, -360, -76)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1526742292]
+polygon = PackedVector2Array(-711, -75, -695, -73, -661, -73, -633, -74, -608, -73, -577, -69, -554, -70, -511, -66, -484, -65, -473, -66, -472, -107, -483, -107, -491, -103, -526, -102, -551, -100, -592, -103, -626, -104, -667, -103, -713, -109)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=137906795]
+polygon = PackedVector2Array(144, 184, 172, 145, 133, 138, 117, 123, 99, 123, 90, 148, 107, 169)
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1904227678]
+polygon = PackedVector2Array(562, 211, 544, 143, 560, 133, 559, 116, 562, 101, 574, 92, 593, 99, 596, 116, 608, 120, 623, 123, 631, 121, 632, 112, 646, 101, 664, 109, 664, 120, 659, 125, 685, 134, 695, 142, 698, 149, 682, 158, 683, 175, 695, 187, 704, 194, 719, 195, 738, 193, 761, 192, 772, 201, 792, 220, 796, 228, 788, 243, 785, 253, 793, 268, 803, 282, 827, 291, 850, 303, 903, 325, 923, 332, 902, 352, 859, 344, 820, 327, 802, 315, 768, 290, 760, 275, 767, 250, 772, 241, 752, 225, 728, 229, 705, 229, 673, 211, 673, 199, 674, 191, 665, 198, 660, 191, 653, 192, 650, 201, 637, 210, 639, 218, 644, 225, 641, 239, 626, 246, 616, 238, 614, 228, 621, 227, 626, 235, 633, 231, 628, 223, 630, 207, 635, 198, 614, 190, 586, 184, 572, 183)
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=2068321468]
+polygon = PackedVector2Array(899, 284, 905, 282, 906, 245, 890, 226, 865, 214, 896, 206, 883, 190, 870, 197, 861, 193, 848, 186, 816, 197, 806, 209, 810, 238)
+
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1460699955]
+polygon = PackedVector2Array(1003, 399, 1018, 379, 1035, 373, 1048, 354, 1090, 345, 1110, 314, 1124, 302, 1162, 301, 1193, 329, 1200, 342, 1162, 361, 1131, 363, 1104, 371, 1118, 383, 1110, 397)
+
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=155990934]
+polygon = PackedVector2Array(1038, 306, 1017, 306, 997, 314, 975, 320, 960, 322, 938, 328, 907, 348, 899, 362, 870, 377, 843, 400, 871, 403, 902, 377, 920, 359, 942, 334)
+
+[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1669617773]
+polygon = PackedVector2Array(1028, 268, 1019, 255, 1040, 225, 1067, 203, 1047, 207, 1054, 184, 1100, 194, 1103, 226)
+
+[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=516844094]
+polygon = PackedVector2Array(815, 37, 823, 34, 824, -5, 811, -9, 801, -4, 790, -5, 780, -19, 760, -34, 735, -37, 707, -27, 693, -22, 682, -11, 671, -4, 677, 23, 696, 12, 722, -2, 750, -8, 777, 19)
+
+[node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1179657327]
+polygon = PackedVector2Array(654, 31, 661, 22, 658, 1, 641, 4, 632, 12, 631, 24, 630, 29, 622, 26, 606, 31, 603, 44, 593, 49, 589, 56, 603, 60, 611, 62, 605, 69, 580, 80, 578, 92, 601, 105, 626, 99, 621, 80, 636, 72, 644, 63, 654, 57, 646, 35)
+
+[node name="CollisionPolygon2D13" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=2046713986]
+polygon = PackedVector2Array(1266, 206, 1226, 219, 1194, 213, 1179, 222, 1151, 213, 1135, 203, 1104, 180, 1097, 158, 1094, 132, 1094, 80, 1105, 83, 1149, 83, 1166, 87, 1122, 100, 1187, 121, 1257, 134)
+
+[node name="CollisionPolygon2D14" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1068023295]
+polygon = PackedVector2Array(980, 129, 1001, 58, 994, 47, 1018, 35, 992, 26, 1016, 18, 972, 18, 931, 74)
+
+[node name="CollisionPolygon2D15" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1686484037]
+polygon = PackedVector2Array(987, -92, 990, -121, 995, -130, 1004, -123, 1029, -107, 1081, -104, 1100, -103, 1122, -123, 1156, -105, 1210, -85, 1259, -87, 1263, -11, 1200, -22, 1145, -36, 1110, -51, 1077, -50, 1087, -75, 1036, -74)
+
+[node name="CollisionPolygon2D16" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1675313109]
+polygon = PackedVector2Array(917, -87, 917, -103, 901, -108, 871, -108, 838, -114, 840, -133, 814, -140, 787, -155, 775, -177, 789, -191, 795, -198, 772, -221, 747, -233, 708, -239, 744, -243, 739, -259, 700, -265, 680, -265, 682, -282, 659, -267, 650, -243, 664, -227, 677, -212, 717, -210, 752, -203, 772, -188, 749, -147, 760, -127, 789, -115, 809, -106, 824, -87, 849, -70)
+
+[node name="CollisionPolygon2D17" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=992162730]
+polygon = PackedVector2Array(978, -194, 999, -220, 1019, -212, 1043, -210, 1075, -216, 1111, -205, 1129, -189, 1148, -181, 1194, -170, 1216, -159, 1215, -135, 1192, -129, 1151, -136, 1130, -146, 1111, -163, 1075, -173, 1059, -169, 1009, -181)
+
+[node name="CollisionPolygon2D18" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1746527708]
+polygon = PackedVector2Array(1181, -203, 1183, -232, 1134, -246, 1110, -257, 1084, -303, 1060, -304, 1010, -332, 964, -335, 930, -366, 953, -400, 1258, -399, 1265, -240, 1234, -222, 1206, -202)
+
+[node name="CollisionPolygon2D19" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1135983217]
+polygon = PackedVector2Array(1012, -282, 1032, -255, 966, -241, 908, -237, 833, -253, 798, -268, 746, -277, 727, -296, 699, -304, 663, -305, 591, -323, 600, -364, 629, -349, 646, -353, 655, -376, 680, -369, 706, -370, 746, -368, 810, -354, 780, -341, 828, -316, 879, -297, 923, -283)
+
+[node name="CollisionPolygon2D20" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1186936593]
+polygon = PackedVector2Array(563, -341, 518, -332, 482, -327, 420, -338, 374, -339, 367, -369, 255, -362, 238, -331, 104, -336, 13, -314, 65, -382, 121, -403, 499, -401)
+
+[node name="CollisionPolygon2D21" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1414150796]
+polygon = PackedVector2Array(-190, -317, -198, -347, -233, -367, -289, -400, -707, -399, -711, -120, -653, -142, -618, -121, -595, -120, -569, -153, -565, -167, -538, -172, -504, -201, -473, -238, -439, -245, -427, -242, -387, -249, -351, -234, -333, -271, -294, -277, -244, -295)
+
+[node name="CollisionPolygon2D22" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1326778109]
+polygon = PackedVector2Array(-223, 43, -223, -2, -207, -1, -210, 46, -108, 50, -106, 70, -222, 69, -223, 46)
+
+[node name="CollisionPolygon2D23" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1026308825]
+polygon = PackedVector2Array(-45, 68, -43, 45, -32, 46, 57, 48, 60, -1, 72, 0, 74, 69)
+
+[node name="CollisionPolygon2D24" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=9723726]
+polygon = PackedVector2Array(61, -34, 73, -33, 71, -104, -49, -105, -48, -83, 57, -80)
+
+[node name="CollisionPolygon2D25" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1300332139]
+polygon = PackedVector2Array(-223, -32, -207, -33, -209, -81, -101, -82, -103, -106, -224, -106)
+
+[node name="CollisionPolygon2D26" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=322159915]
+polygon = PackedVector2Array(1080, 136, 1080, 80, 1000, 56, 976, 128, 1064, 152)
+
+[node name="CollisionPolygon2D27" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=568267138]
+polygon = PackedVector2Array(-424, 56, -400, 64, -400, 24, -448, 0, -456, 8, -416, 32)
+
+[node name="CollisionPolygon2D28" type="CollisionPolygon2D" parent="Objeto/ColisionesPiedras/PiedraGrande/StaticBody2D" unique_id=1359956102]
+polygon = PackedVector2Array(272, -288, 360, -296, 320, -320, 368, -328, 360, -360, 256, -360, 248, -336, 272, -328, 296, -328)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=954505643]
+y_sort_enabled = true
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D" unique_id=709288400]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node2D/StaticBody2D" unique_id=1435276862]
+position = Vector2(-8, 0)
+polygon = PackedVector2Array(-632, 48, -464, 48, -480, -48, -600, -56, -656, -48)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Node2D/StaticBody2D" unique_id=1660184378]
+polygon = PackedVector2Array(459, 75, 470, 65, 458, 51, 458, 40, 502, 39, 517, 30, 518, 6, 471, -63, 308, -61, 309, -36, 355, 41, 372, 44, 380, 54, 397, 54)

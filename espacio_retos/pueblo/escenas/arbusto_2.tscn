@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://d3t27o1hm6h3d"]
+
+[ext_resource type="Texture2D" uid="uid://bw7uw5nycbopn" path="res://espacio_arte_ui/objetos/nivel_base/Arbustosmovimiento.png" id="1_5435p"]
+[ext_resource type="Script" uid="uid://b7vaq1f0r3jj8" path="res://espacio_retos/pueblo/scripts/arbusto_2.gd" id="1_gjo81"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjo81"]
+atlas = ExtResource("1_5435p")
+region = Rect2(0, 177, 223, 157)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e85a1"]
+atlas = ExtResource("1_5435p")
+region = Rect2(223, 177, 223, 157)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4aedw"]
+atlas = ExtResource("1_5435p")
+region = Rect2(446, 177, 223, 157)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pct7j"]
+atlas = ExtResource("1_5435p")
+region = Rect2(669, 177, 223, 157)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmx6u"]
+atlas = ExtResource("1_5435p")
+region = Rect2(892, 177, 223, 157)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7w1od"]
+atlas = ExtResource("1_5435p")
+region = Rect2(1115, 177, 223, 157)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cnk4i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gjo81")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e85a1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4aedw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pct7j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mmx6u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7w1od")
+}],
+"loop": 0,
+"name": &"arbusto_1",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cnk4i"]
+radius = 120.0
+
+[node name="ArbustoInteractivo" type="Node2D" unique_id=1813576841]
+y_sort_enabled = true
+script = ExtResource("1_gjo81")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1982975344]
+sprite_frames = SubResource("SpriteFrames_cnk4i")
+animation = &"arbusto_1"
+
+[node name="DeteccionPaso" type="Area2D" parent="." unique_id=812792463]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DeteccionPaso" unique_id=1128459468]
+shape = SubResource("CircleShape2D_cnk4i")

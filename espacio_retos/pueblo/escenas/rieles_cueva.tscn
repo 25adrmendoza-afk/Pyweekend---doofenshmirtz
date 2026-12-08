@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://jmuvqpjd4sin"]
+
+[ext_resource type="Script" uid="uid://cvdvrfayo0n38" path="res://espacio_retos/pueblo/scripts/rieles_cueva.gd" id="1_plikl"]
+[ext_resource type="Texture2D" uid="uid://cex117b5ow4fx" path="res://espacio_arte_ui/objetos/nivel_base/Vagónmovimiento.png" id="2_tvgfv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_plikl"]
+atlas = ExtResource("2_tvgfv")
+region = Rect2(0, 297, 168, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tvgfv"]
+atlas = ExtResource("2_tvgfv")
+region = Rect2(168, 297, 168, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4qf5w"]
+atlas = ExtResource("2_tvgfv")
+region = Rect2(336, 297, 168, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_malfx"]
+atlas = ExtResource("2_tvgfv")
+region = Rect2(504, 297, 168, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gtsbt"]
+atlas = ExtResource("2_tvgfv")
+region = Rect2(672, 297, 168, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qy50j"]
+atlas = ExtResource("2_tvgfv")
+region = Rect2(840, 297, 168, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wm7o6"]
+atlas = ExtResource("2_tvgfv")
+region = Rect2(1008, 297, 168, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xw1ph"]
+atlas = ExtResource("2_tvgfv")
+region = Rect2(1176, 297, 168, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_akxv4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_plikl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tvgfv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4qf5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_malfx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gtsbt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qy50j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wm7o6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xw1ph")
+}],
+"loop": 2,
+"name": &"entrar_cueva",
+"speed": 3.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cnk4i"]
+size = Vector2(212.5, 95)
+
+[node name="RielesCueva" type="Node2D" unique_id=1795095353]
+script = ExtResource("1_plikl")
+
+[node name="CarritoYRieles" type="AnimatedSprite2D" parent="." unique_id=2092271785]
+sprite_frames = SubResource("SpriteFrames_akxv4")
+animation = &"entrar_cueva"
+
+[node name="ZonaActivarCarrito" type="Area2D" parent="." unique_id=1532609767]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaActivarCarrito" unique_id=531709675]
+shape = SubResource("RectangleShape2D_cnk4i")

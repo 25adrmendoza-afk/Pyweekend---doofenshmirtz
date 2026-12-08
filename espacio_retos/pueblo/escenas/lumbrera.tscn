@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cna8e6npluntr"]
+
+[ext_resource type="Script" uid="uid://cpbgqu1kgglrb" path="res://espacio_retos/pueblo/scripts/lumbrera.gd" id="1_cbx0u"]
+[ext_resource type="Texture2D" uid="uid://clwfbetxyqn2l" path="res://espacio_arte_ui/objetos/nivel_base/lumbreras.png" id="1_ydgjr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cbx0u"]
+atlas = ExtResource("1_ydgjr")
+region = Rect2(343, 135, 170, 306)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q1rc1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cbx0u")
+}],
+"loop": 1,
+"name": &"lumbrera",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oco13"]
+size = Vector2(39.000008, 14.863968)
+
+[sub_resource type="Gradient" id="Gradient_de01d"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_hedls"]
+gradient = SubResource("Gradient_de01d")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[node name="Lumbrera" type="StaticBody2D" unique_id=983811691]
+position = Vector2(0, -70)
+script = ExtResource("1_cbx0u")
+
+[node name="AnimacionLumbrera" type="AnimatedSprite2D" parent="." unique_id=2076751871]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_q1rc1")
+animation = &"lumbrera"
+
+[node name="ColisionLumbrera" type="CollisionShape2D" parent="." unique_id=566719747]
+position = Vector2(-5.5, 61.431984)
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_oco13")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=645010533]
+scale = Vector2(1.8, 1.8)
+color = Color(1, 0.8352941, 0.5411765, 1)
+shadow_color = Color(0, 0, 0, 1)
+texture = SubResource("GradientTexture2D_hedls")

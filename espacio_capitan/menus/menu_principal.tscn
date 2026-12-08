@@ -1,0 +1,148 @@
+[gd_scene format=3 uid="uid://bhruim577v8y1"]
+
+[ext_resource type="Script" uid="uid://d3mmbcivumldd" path="res://espacio_capitan/menus/menu_principal.gd" id="1_4jnql"]
+[ext_resource type="Theme" uid="uid://76ds32qo0c4g" path="res://espacio_arte_ui/ui/tema_juego.tres" id="1_way0v"]
+[ext_resource type="Texture2D" uid="uid://csamjgmpru7bw" path="res://espacio_arte_ui/objetos/fondo_menu.jpeg" id="3_yj0u7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_34veg"]
+bg_color = Color(0.42956328, 0.25969335, 0.11469693, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.16862746, 0.101960786, 0.0627451, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="MenuPrincipal" type="Control" unique_id=1369093315]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_way0v")
+script = ExtResource("1_4jnql")
+
+[node name="Fondo" type="ColorRect" parent="." unique_id=288184975]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.24998793, 0.13400409, 0.030728271, 1)
+
+[node name="centro" type="CenterContainer" parent="." unique_id=812169094]
+custom_minimum_size = Vector2(1334, 756)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Lienzo" type="Control" parent="centro" unique_id=880815386]
+custom_minimum_size = Vector2(1344, 756)
+layout_mode = 2
+
+[node name="FondoImagen" type="TextureRect" parent="centro/Lienzo" unique_id=658497743]
+texture_filter = 2
+custom_minimum_size = Vector2(1344, 756)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_yj0u7")
+expand_mode = 1
+
+[node name="Columna" type="VBoxContainer" parent="centro/Lienzo" unique_id=237585648]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 410.0
+offset_right = 836.0
+offset_bottom = 723.0
+theme_override_constants/separation = 14
+
+[node name="BotonJugar" type="Button" parent="centro/Lienzo/Columna" unique_id=783988362]
+unique_name_in_owner = true
+layout_mode = 2
+text = "JUGAR"
+
+[node name="BotonReiniciar" type="Button" parent="centro/Lienzo/Columna" unique_id=1666933417]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 56)
+layout_mode = 2
+text = "REINICIAR NIVEL"
+
+[node name="BotonVotar" type="Button" parent="centro/Lienzo/Columna" unique_id=1852575034]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 56)
+layout_mode = 2
+text = "VOTAR"
+
+[node name="Aviso" type="Label" parent="centro/Lienzo" unique_id=279360099]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 0
+offset_left = 507.0
+offset_top = 374.0
+offset_right = 827.0
+offset_bottom = 397.0
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="VentanaVoto" type="PanelContainer" parent="centro/Lienzo" unique_id=1181338888]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(480, 220)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -110.0
+offset_right = 240.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_34veg")
+
+[node name="Contenido" type="VBoxContainer" parent="centro/Lienzo/VentanaVoto" unique_id=580290835]
+layout_mode = 2
+
+[node name="AvisoVoto" type="Label" parent="centro/Lienzo/VentanaVoto/Contenido" unique_id=790259632]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="CampoCodigo" type="LineEdit" parent="centro/Lienzo/VentanaVoto/Contenido" unique_id=777005779]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Código de la publicación."
+
+[node name="Botones" type="HBoxContainer" parent="centro/Lienzo/VentanaVoto/Contenido" unique_id=346200825]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 40
+
+[node name="BotonCanjear" type="Button" parent="centro/Lienzo/VentanaVoto/Contenido/Botones" unique_id=1026448435]
+unique_name_in_owner = true
+layout_mode = 2
+text = "CANJEAR"
+
+[node name="BotonCerrarVoto" type="Button" parent="centro/Lienzo/VentanaVoto/Contenido/Botones" unique_id=403824942]
+unique_name_in_owner = true
+layout_mode = 2
+text = "CERRAR"
+
+[connection signal="pressed" from="centro/Lienzo/Columna/BotonJugar" to="." method="_on_boton_jugar_pressed"]
