@@ -12,6 +12,7 @@ monitoring = false
 shape = SubResource("RectangleShape2D_xrivr")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=877786636]
+visible = false
 offset_left = -16.0
 offset_top = -90.0
 offset_right = 16.0

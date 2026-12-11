@@ -62,6 +62,7 @@ signal derrotado
 var vida_actual: int
 var tiempo_proteccion: float = 0.0
 var muerto: bool = false
+var punto_reaparicion: Vector2
 
 # RETROCESO POR IMPACTO
 
@@ -80,6 +81,8 @@ var monedas: int = 0
 
 var control_activo: bool = true
 func _ready():
+	punto_reaparicion = global_position
+
 	vida_actual = vida_maxima
 	vida_cambiada.emit(vida_actual, vida_maxima)
 	motion_mode = CharacterBody2D.MOTION_MODE_GROUNDED
@@ -724,3 +727,44 @@ func recoger_automaticamente():
 
 		if objeto.has_method("interactuar"):
 			objeto.call("interactuar", self)
+
+
+# SISTEMA DE CAIDA AL VACIO
+
+func caer_al_vacio() -> void:
+
+	if muerto:
+		return
+
+	# Una caida siempre resta una vida
+	tiempo_proteccion = 0.0
+
+	# Regresar al punto seguro
+	global_position = punto_reaparicion
+	velocity = Vector2.ZERO
+
+	# Restablecer el movimiento
+	escalando = false
+	escalera_actual = null
+	direccion_bloqueada = 0.0
+
+	recogiendo = false
+	aterrizando = false
+	salto_en_movimiento = false
+	estaba_en_suelo = false
+
+	set_collision_mask_value(4, true)
+
+	# Utilizar el sistema de dano existente
+	recibir_dano(1)
+
+	# Evitar retroceso al reaparecer
+	tiempo_retroceso = 0.0
+	direccion_retroceso = 0.0
+	velocity = Vector2.ZERO
+
+	if not muerto:
+		restaurar_sprite()
+		animacion.play("idle_side")
+
+	print("Cantuña cayó al vacío")
