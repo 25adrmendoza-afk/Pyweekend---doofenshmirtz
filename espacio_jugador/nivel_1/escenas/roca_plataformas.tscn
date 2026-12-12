@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://dpb3d4klrabuk"]
+
+[ext_resource type="Script" uid="uid://dvflnurd3hqeg" path="res://espacio_jugador/nivel_1/scripts/roca_plataformas.gd" id="1_uboh2"]
+[ext_resource type="Texture2D" uid="uid://b5w1ae5klur8y" path="res://espacio_arte_ui/objetos/nivel_base/Roca cayendo.png" id="2_32xlu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k8n4f"]
+atlas = ExtResource("2_32xlu")
+region = Rect2(0, 0, 242, 224)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_008sc"]
+atlas = ExtResource("2_32xlu")
+region = Rect2(256, 51, 246, 236)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ql8e"]
+atlas = ExtResource("2_32xlu")
+region = Rect2(513, 98, 246, 236)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ph1ux"]
+atlas = ExtResource("2_32xlu")
+region = Rect2(769, 136, 246, 236)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8npos"]
+atlas = ExtResource("2_32xlu")
+region = Rect2(1027, 196, 246, 236)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5l3dl"]
+atlas = ExtResource("2_32xlu")
+region = Rect2(1282, 231, 246, 236)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vp72p"]
+atlas = ExtResource("2_32xlu")
+region = Rect2(1544, 268, 246, 236)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4rsbn"]
+atlas = ExtResource("2_32xlu")
+region = Rect2(1790, 276, 246, 236)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_14cdr"]
+animations = [{
+"frames": [{
+"duration": 1.7,
+"texture": SubResource("AtlasTexture_k8n4f")
+}, {
+"duration": 1.7,
+"texture": SubResource("AtlasTexture_008sc")
+}, {
+"duration": 1.7,
+"texture": SubResource("AtlasTexture_4ql8e")
+}, {
+"duration": 1.7,
+"texture": SubResource("AtlasTexture_ph1ux")
+}, {
+"duration": 1.7,
+"texture": SubResource("AtlasTexture_8npos")
+}, {
+"duration": 1.7,
+"texture": SubResource("AtlasTexture_5l3dl")
+}, {
+"duration": 1.7,
+"texture": SubResource("AtlasTexture_vp72p")
+}, {
+"duration": 1.7,
+"texture": SubResource("AtlasTexture_4rsbn")
+}],
+"loop": 0,
+"name": &"roca_caida",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_htemk"]
+radius = 31.0
+
+[node name="Roca" type="Area2D" unique_id=960477071]
+script = ExtResource("1_uboh2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=961861159]
+position = Vector2(-1.9073486e-06, -0.9999962)
+scale = Vector2(0.35748944, 0.33898303)
+sprite_frames = SubResource("SpriteFrames_14cdr")
+animation = &"roca_caida"
+frame = 7
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1648261446]
+position = Vector2(1, 1)
+shape = SubResource("CircleShape2D_htemk")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1938693479]
+position = Vector2(37, 35)
+rect = Rect2(-66, -66, 60.458015, 60)

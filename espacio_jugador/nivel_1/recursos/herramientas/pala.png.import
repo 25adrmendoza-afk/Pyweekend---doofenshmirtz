@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brg486wcwke3n"
-path="res://.godot/imported/cuerda.png-dff4c8a2f86cf4e9163b081f8119213a.ctex"
+uid="uid://bc4ap5ldgetfa"
+path="res://.godot/imported/pala.png-10d1fc7f68ea81455621983e30001de4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://espacio_retos/nivel_1/recursos/cuerda.png"
-dest_files=["res://.godot/imported/cuerda.png-dff4c8a2f86cf4e9163b081f8119213a.ctex"]
+source_file="res://espacio_jugador/nivel_1/recursos/herramientas/pala.png"
+dest_files=["res://.godot/imported/pala.png-10d1fc7f68ea81455621983e30001de4.ctex"]
 
 [params]
 

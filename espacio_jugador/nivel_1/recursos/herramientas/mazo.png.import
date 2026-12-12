@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bw6xu5y2dlxbx"
-path="res://.godot/imported/hoz.png-f2bd9c0e01255bf8668f7520418a96e2.ctex"
+uid="uid://ccr4d525gcwl2"
+path="res://.godot/imported/mazo.png-a3fe9088df92687b438868817460ec7e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://espacio_retos/nivel_1/recursos/hoz.png"
-dest_files=["res://.godot/imported/hoz.png-f2bd9c0e01255bf8668f7520418a96e2.ctex"]
+source_file="res://espacio_jugador/nivel_1/recursos/herramientas/mazo.png"
+dest_files=["res://.godot/imported/mazo.png-a3fe9088df92687b438868817460ec7e.ctex"]
 
 [params]
 

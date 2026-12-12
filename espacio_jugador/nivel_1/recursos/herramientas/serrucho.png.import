@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b8prb1gyf442u"
-path="res://.godot/imported/mapa_nivel_1.jpg-fab8e0f60aff0456a3f96d312f7fc898.ctex"
+uid="uid://bqbcoqy6mhh26"
+path="res://.godot/imported/serrucho.png-603908c635b39e9cf1103bfd8d2df70a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://espacio_retos/nivel_1/recursos/mapa_nivel_1.jpg"
-dest_files=["res://.godot/imported/mapa_nivel_1.jpg-fab8e0f60aff0456a3f96d312f7fc898.ctex"]
+source_file="res://espacio_jugador/nivel_1/recursos/herramientas/serrucho.png"
+dest_files=["res://.godot/imported/serrucho.png-603908c635b39e9cf1103bfd8d2df70a.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpjf5c538nber"
-path="res://.godot/imported/hacha.png-049dca393cd53aaef755dd37d218010c.ctex"
+uid="uid://bw6xu5y2dlxbx"
+path="res://.godot/imported/hoz.png-057002f615bfb2c8a92407f644f008f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://espacio_retos/nivel_1/recursos/hacha.png"
-dest_files=["res://.godot/imported/hacha.png-049dca393cd53aaef755dd37d218010c.ctex"]
+source_file="res://espacio_jugador/nivel_1/recursos/herramientas/hoz.png"
+dest_files=["res://.godot/imported/hoz.png-057002f615bfb2c8a92407f644f008f8.ctex"]
 
 [params]
 

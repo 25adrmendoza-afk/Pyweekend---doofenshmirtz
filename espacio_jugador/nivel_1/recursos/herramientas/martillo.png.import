@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctpdr3cwwop47"
-path="res://.godot/imported/pico.png-07f6d6f1599e0c4fd0399af6a760e087.ctex"
+uid="uid://cqslfe8xblop4"
+path="res://.godot/imported/martillo.png-888d09363faec9b912237fe81e035aa4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://espacio_retos/nivel_1/recursos/pico.png"
-dest_files=["res://.godot/imported/pico.png-07f6d6f1599e0c4fd0399af6a760e087.ctex"]
+source_file="res://espacio_jugador/nivel_1/recursos/herramientas/martillo.png"
+dest_files=["res://.godot/imported/martillo.png-888d09363faec9b912237fe81e035aa4.ctex"]
 
 [params]
 

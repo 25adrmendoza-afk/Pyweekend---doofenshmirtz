@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://walnoumcbn45"]
 
 [ext_resource type="Script" uid="uid://2fd6uchjcag2" path="res://espacio_retos/sistemas/roca.gd" id="1_ry3p8"]
-[ext_resource type="Texture2D" uid="uid://b5w1ae5klur8y" path="res://espacio_arte_ui/objetos/Roca cayendo.png" id="2_ry3p8"]
+[ext_resource type="Texture2D" uid="uid://b5w1ae5klur8y" path="res://espacio_arte_ui/objetos/nivel_base/Roca cayendo.png" id="2_ry3p8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_k8n4f"]
 atlas = ExtResource("2_ry3p8")

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqbcoqy6mhh26"
-path="res://.godot/imported/serrucho.png-7629a22043046c5a1d5669c72d20e380.ctex"
+uid="uid://bpjf5c538nber"
+path="res://.godot/imported/hacha.png-a3e0d01fcb81cfb8d85f609d733bfea9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://espacio_retos/nivel_1/recursos/serrucho.png"
-dest_files=["res://.godot/imported/serrucho.png-7629a22043046c5a1d5669c72d20e380.ctex"]
+source_file="res://espacio_jugador/nivel_1/recursos/herramientas/hacha.png"
+dest_files=["res://.godot/imported/hacha.png-a3e0d01fcb81cfb8d85f609d733bfea9.ctex"]
 
 [params]
 
