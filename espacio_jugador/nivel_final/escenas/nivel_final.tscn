@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bmf1qdw6ov5nq"]
+
+[ext_resource type="Script" uid="uid://2djusdn65muo" path="res://espacio_jugador/nivel_final/scripts/fondos_final.gd" id="1_67uay"]
+[ext_resource type="PackedScene" uid="uid://dcl3xkdxlbwxh" path="res://espacio_jugador/escenas/cantuna_plataformas.tscn" id="1_fqron"]
+[ext_resource type="Script" uid="uid://rcv4cgm41gh7" path="res://espacio_jugador/nivel_final/scripts/terreno_final.gd" id="1_pm43y"]
+[ext_resource type="Script" uid="uid://b785niim83fjs" path="res://espacio_jugador/nivel_final/scripts/obstaculos.gd" id="2_iu28w"]
+[ext_resource type="PackedScene" uid="uid://cfnpjlhg1i4d3" path="res://espacio_jugador/nivel_final/escenas/diablo_final.tscn" id="2_yugfj"]
+[ext_resource type="Script" uid="uid://guuq3o45wl0o" path="res://espacio_jugador/nivel_final/scripts/puntos_control.gd" id="3_2roe6"]
+[ext_resource type="Script" uid="uid://dpn4mfy4431wv" path="res://espacio_jugador/nivel_final/scripts/camara_final.gd" id="3_bauta"]
+[ext_resource type="Script" uid="uid://wjcaef1g7dd7" path="res://espacio_jugador/nivel_final/scripts/texturas_final.gd" id="3_cswy5"]
+[ext_resource type="Script" uid="uid://myxsifstyljv" path="res://espacio_jugador/nivel_final/scripts/audio_final.gd" id="6_cswy5"]
+
+[node name="NivelFinal" type="Node2D" unique_id=398602573]
+
+[node name="Fondos" type="Node2D" parent="." unique_id=1560682844]
+script = ExtResource("1_67uay")
+
+[node name="Terreno" type="Node2D" parent="." unique_id=2068010869]
+script = ExtResource("1_pm43y")
+
+[node name="Decoracion" type="Node2D" parent="." unique_id=481482994]
+script = ExtResource("3_cswy5")
+
+[node name="Obstaculos" type="Node2D" parent="." unique_id=91319521]
+script = ExtResource("2_iu28w")
+
+[node name="Enemigos" type="Node2D" parent="." unique_id=1753130186]
+
+[node name="DiabloFinal" parent="Enemigos" unique_id=1497898178 instance=ExtResource("2_yugfj")]
+position = Vector2(30, 475)
+
+[node name="Efectos" type="Node2D" parent="." unique_id=1623055427]
+script = ExtResource("6_cswy5")
+
+[node name="PuntosControl" type="Node2D" parent="." unique_id=893087399]
+script = ExtResource("3_2roe6")
+
+[node name="CantunaPlataformas" parent="." unique_id=1258401112 instance=ExtResource("1_fqron")]
+position = Vector2(350, 450)
+velocidad = 280.0
+fuerza_salto = 540.0
+
+[node name="CamaraFinal" type="Camera2D" parent="." unique_id=1485447546]
+script = ExtResource("3_bauta")
